@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bác sĩ vườn rau</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f7a3a">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script src="config.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a12);--ink:light-dark(#14231a,#e8f2ea);--soft:light-dark(#5a6b60,#a9bcae);--leaf:light-dark(#1f7a3a,#4cc06a);--leafbg:light-dark(#e7f4ea,#183222);--band:light-dark(#1f7a3a,#14351f);--warn:light-dark(#b3261e,#ff8a80);--line:light-dark(#d8e3db,#2a3d2f);--sun:#ffc93c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:20px 16px 0}
+.wrap{max-width:900px;margin:0 auto}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:0 0 6px;font-weight:800}
+header p{margin:0 0 16px;opacity:.9}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px 16px;border-radius:12px 12px 0 0;font-weight:600;opacity:.85}
+nav a[aria-current]{background:var(--bg);color:var(--ink);opacity:1}
+main{padding:20px 16px 40px}
+section[hidden]{display:none}
+.drop{border:2px dashed var(--leaf);background:var(--leafbg);border-radius:20px;padding:22px;text-align:center}
+.drop svg{width:120px;height:120px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;font:600 16px/1 inherit;font-family:inherit;min-height:48px;padding:0 20px;border-radius:999px;border:2px solid var(--leaf);background:var(--leaf);color:#fff;cursor:pointer}
+.btn.alt,button.alt{background:transparent;color:var(--leaf)}
+button:focus-visible,.btn:focus-within,a:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.status{color:var(--soft);font-size:14px;margin-top:10px}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--leaf);width:0}
+#preview{display:none;max-width:100%;max-height:320px;border-radius:16px;margin:16px auto 0}
+.res{margin-top:18px;display:grid;gap:12px}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--bg)}
+.card h3{margin:0 0 4px;font-size:20px;line-height:1.2}
+.card .pct{font-weight:800;color:var(--leaf);font-size:22px;float:right;margin-left:10px}
+.card.top{border:2px solid var(--leaf);background:var(--leafbg)}
+.meta{color:var(--soft);font-size:14px;margin:0 0 8px}
+dl{margin:0}dt{font-weight:600;margin-top:8px}dd{margin:0}
+.note{background:light-dark(#fff6d6,#2e2a12);border-radius:12px;padding:12px 14px;font-size:14px}
+.note.bad{background:light-dark(#fde8e6,#3a1a18)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.chip{border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:44px;font:500 15px/1 inherit;font-family:inherit}
+.chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leafbg);color:var(--ink);font-weight:700}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px}
+input[type=search]{width:100%;font:16px inherit;font-family:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+details summary{cursor:pointer;font-weight:600;color:var(--leaf);margin-top:8px}
+.tag{display:inline-block;font-size:13px;border-radius:6px;padding:1px 8px;background:var(--leafbg);color:var(--leaf);font-weight:600;margin-right:6px}
+select,#gnote{width:100%;font:16px inherit;font-family:inherit;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin:4px 0 12px}
+.agree{display:flex;gap:10px;align-items:center;margin:4px 0 12px;min-height:44px}.agree input{width:22px;height:22px;accent-color:var(--leaf)}
+button:disabled{opacity:.45;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.grid figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px}.grid img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.grid figcaption{padding:6px 8px}
+footer{color:var(--soft);font-size:13px;padding:0 16px 30px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Bác sĩ vườn rau</h1>
+<p>Chẩn đoán bệnh cà chua, dưa chuột, dưa hấu, dưa lưới, cải và đậu. Miễn phí, dùng được cả khi không có mạng. <button id="inst" class="alt" hidden style="min-height:40px;background:#fff;color:#1f7a3a;border-color:#fff;margin-left:6px">Cài lên điện thoại</button></p>
+<nav aria-label="Chức năng">
+<a href="#chup" data-v="chup">Chụp ảnh</a>
+<a href="#hoi" data-v="hoi">Triệu chứng</a>
+<a href="#thu-vien" data-v="thu-vien">Thư viện</a>
+</nav></div></header>
+<main class="wrap">
+
+<section id="v-chup">
+<div class="drop" id="drop">
+<svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 108C60 70 60 50 60 40" stroke="#2e7d32" stroke-width="5" fill="none"/><path d="M60 62C30 66 16 44 18 22c26-2 44 12 42 40z" fill="#4caf50"/><path d="M60 52c26 2 40-16 40-38-24 0-42 12-40 38z" fill="#66bb6a"/><circle cx="34" cy="38" r="5" fill="#8d6e3a"/><circle cx="44" cy="48" r="3.5" fill="#8d6e3a"/><circle cx="80" cy="30" r="4" fill="#8d6e3a"/></svg>
+<h2>Chụp lá hoặc quả bị bệnh</h2>
+<p style="margin:0">Chụp gần, rõ một lá, đủ sáng. AI chạy ngay trên máy của bạn.</p>
+<div class="btns">
+<label class="btn">Chụp ảnh<input type="file" id="cam" accept="image/*" capture="environment"></label>
+<label class="btn alt">Chọn ảnh có sẵn<input type="file" id="pick" accept="image/*"></label>
+</div>
+<div class="status" id="st">Đang tải mô hình AI…</div>
+<div class="bar"><i id="pb"></i></div>
+</div>
+<img id="preview" alt="Ảnh bạn vừa chọn">
+<div class="res" id="res"></div>
+<form class="card" id="give" hidden>
+<h3>Giúp AI chính xác hơn</h3>
+<p class="meta">Gửi ảnh này kèm bệnh đúng để huấn luyện lại AI. Ảnh được thu nhỏ, không kèm tên hay vị trí của bạn.</p>
+<label for="truth"><b>Bệnh đúng là</b></label>
+<select id="truth"></select>
+<label for="gnote"><b>Ghi chú</b> (không bắt buộc)</label>
+<input id="gnote" maxlength="200" placeholder="Ví dụ: giống dưa lưới Taki, trồng nhà màng">
+<label class="agree"><input type="checkbox" id="gok"> Tôi đồng ý gửi ảnh này để cải thiện AI.</label>
+<button type="submit" id="gbtn" disabled>Gửi ảnh</button>
+<p class="status" id="gst"></p>
+</form>
+</section>
+
+<section id="v-hoi" hidden>
+<h2>Cây của bạn bị gì?</h2>
+<p class="meta">Chọn loại cây, rồi chọn những dấu hiệu bạn thấy.</p>
+<div class="chips" id="crops"></div>
+<div class="chips" id="signs"></div>
+<div class="res" id="qres"></div>
+</section>
+
+<section id="v-thu-vien" hidden>
+<h2>Thư viện bệnh</h2>
+<p class="meta" id="libcount"></p>
+<div class="chips" id="lcrops"></div>
+<input type="search" id="q" placeholder="Tìm bệnh, ví dụ: sương mai" aria-label="Tìm bệnh">
+<div class="res" id="lib"></div>
+</section>
+</main>
+<footer class="wrap">Kết quả chỉ để tham khảo. Hãy hỏi cán bộ khuyến nông khi bệnh lan rộng. Khi dùng thuốc, đọc kỹ nhãn và giữ đủ thời gian cách ly trước khi thu hoạch. Dữ liệu ảnh: PlantVillage, PlantDoc, iBean (Makerere AI Lab), Cucumber Disease Recognition Dataset (CC BY 4.0).</footer>
+
+<script src="lib/ort.wasm.min.js"></script>
+<script>
+{
+const CROPS={ca_chua:'Cà chua',dua_chuot:'Dưa chuột',dua:'Dưa hấu, dưa lưới',cai:'Các loại cải',dau:'Các loại đậu'};
+const SIGNS={dom_tron_vong:'Đốm tròn có vòng',dom_nho:'Nhiều đốm nhỏ li ti',dom_goc_canh:'Đốm góc cạnh theo gân lá',vet_ung_nuoc:'Vết loang úng nước',moc_mat_duoi:'Mốc ở mặt dưới lá',bot_trang:'Lớp bột trắng trên lá',mun_gi_sat:'Mụn bột nâu đỏ',vang_la:'Lá vàng',xoan_kham:'Lá xoăn, khảm, biến dạng',heo:'Cây héo',nut_chay_nhua:'Thân nứt, chảy nhựa',thoi_nhun:'Thối nhũn, mùi hôi',qua_thoi:'Quả có vết thối, lõm',la_thung:'Lá thủng lỗ, bị ăn'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let D=[],labels=[],last=null,sess=null,crop='ca_chua',lcrop='',picked=new Set();
+
+const card=(d,extra='',top=false)=>`<article class="card${top?' top':''}">${extra}<h3>${esc(d.name)}</h3><p class="meta"><span class="tag">${esc(CROPS[d.crop])}</span>${d.cause?esc(d.cause):''}</p><dl>${d.healthy?'':`<dt>Triệu chứng</dt><dd>${esc(d.symptoms)}</dd><dt>Dễ phát sinh khi</dt><dd>${esc(d.when)}</dd>`}<dt>${d.healthy?'Gợi ý':'Cách xử lý'}</dt><dd>${esc(d.treat)}</dd></dl></article>`;
+
+// views
+const show=()=>{const v=(location.hash.slice(1))||'chup';for(const k of['chup','hoi','thu-vien']){$('v-'+k).hidden=k!==v;const a=document.querySelector(`nav a[data-v="${k}"]`);k===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}};
+addEventListener('hashchange',show);show();
+
+// symptom quiz
+const drawQuiz=()=>{
+ $('crops').innerHTML=Object.entries(CROPS).map(([k,v])=>`<button class="chip" data-c="${k}" aria-pressed="${k===crop}">${v}</button>`).join('');
+ const avail=new Set(D.filter(d=>d.crop===crop).flatMap(d=>d.signs));
+ $('signs').innerHTML=Object.entries(SIGNS).filter(([k])=>avail.has(k)).map(([k,v])=>`<button class="chip" data-s="${k}" aria-pressed="${picked.has(k)}">${v}</button>`).join('');
+ if(!picked.size){$('qres').innerHTML='<p class="meta">Chọn ít nhất một dấu hiệu để xem các bệnh có thể gặp.</p>';return}
+ const r=D.filter(d=>d.crop===crop&&!d.healthy).map(d=>({d,s:d.signs.filter(x=>picked.has(x)).length/Math.max(picked.size,d.signs.length)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,4);
+ $('qres').innerHTML=r.length?r.map((x,i)=>card(x.d,`<span class="pct">${Math.round(x.s*100)}% khớp</span>`,i===0)).join(''):'<p class="note">Không có bệnh nào trong thư viện khớp các dấu hiệu này. Hãy thử chụp ảnh hoặc hỏi cán bộ khuyến nông.</p>';
+};
+$('crops').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){crop=c.dataset.c;picked.clear();drawQuiz()}});
+$('signs').addEventListener('click',e=>{const s=e.target.closest('[data-s]');if(s){const k=s.dataset.s;picked.has(k)?picked.delete(k):picked.add(k);drawQuiz()}});
+
+// library
+const drawLib=()=>{
+ $('lcrops').innerHTML=[['','Tất cả'],...Object.entries(CROPS)].map(([k,v])=>`<button class="chip" data-l="${k}" aria-pressed="${k===lcrop}">${v}</button>`).join('');
+ const q=$('q').value.trim().toLowerCase();
+ const r=D.filter(d=>!d.healthy&&(!lcrop||d.crop===lcrop)&&(!q||(d.name+' '+d.symptoms+' '+(d.cause||'')).toLowerCase().includes(q)));
+ $('libcount').textContent=`${D.filter(d=>!d.healthy).length} bệnh và vấn đề thường gặp trên 5 nhóm cây.`;
+ $('lib').innerHTML=r.map(d=>card(d,d.noAI?'':'<span class="pct" style="font-size:13px">AI nhận ảnh</span>')).join('')||'<p class="meta">Không tìm thấy.</p>';
+};
+$('lcrops').addEventListener('click',e=>{const c=e.target.closest('[data-l]');if(c){lcrop=c.dataset.l;drawLib()}});
+$('q').addEventListener('input',drawLib);
+
+// AI
+const entryFor=l=>D.find(d=>d.id===l)||D.find(d=>d.ai===l);
+async function loadModel(){
+ try{
+  ort.env.wasm.wasmPaths=new URL('lib/',location.href).href;ort.env.wasm.numThreads=1;
+  const r=await fetch('plant_disease.onnx');const total=+r.headers.get('Content-Length')||16915990;
+  const rd=r.body.getReader();const parts=[];let got=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('pb').style.width=Math.min(100,got/total*100)+'%';$('st').textContent=`Đang tải mô hình AI… ${(got/1048576).toFixed(1)} / ${(total/1048576).toFixed(1)} MB`}
+  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  sess=await ort.InferenceSession.create(buf,{executionProviders:['wasm']});
+  $('st').textContent='AI đã sẵn sàng. Chụp hoặc chọn một ảnh.';$('pb').parentElement.style.display='none';
+ }catch(err){$('st').textContent='Không tải được mô hình AI: '+err.message+'. Bạn vẫn dùng được phần hỏi theo triệu chứng.';}
+}
+function toTensor(img){
+ const c=document.createElement('canvas');c.width=c.height=224;const x=c.getContext('2d');
+ const s=224/Math.min(img.naturalWidth,img.naturalHeight),w=img.naturalWidth*s,h=img.naturalHeight*s;
+ x.drawImage(img,(224-w)/2,(224-h)/2,w,h);
+ const p=x.getImageData(0,0,224,224).data,f=new Float32Array(3*224*224),m=[.485,.456,.406],sd=[.229,.224,.225];
+ for(let i=0;i<224*224;i++)for(let k=0;k<3;k++)f[k*50176+i]=(p[i*4+k]/255-m[k])/sd[k];
+ return new ort.Tensor('float32',f,[1,3,224,224]);
+}
+async function run(file){
+ if(!file)return;const url=URL.createObjectURL(file);const img=$('preview');img.src=url;img.style.display='block';
+ await img.decode();
+ if(!sess){$('res').innerHTML='<p class="note">Mô hình AI chưa tải xong, đợi vài giây rồi thử lại.</p>';return}
+ $('res').innerHTML='<p class="meta">Đang phân tích…</p>';
+ const out=await sess.run({image:toTensor(img)});const z=[...out.logits.data],mx=Math.max(...z),e=z.map(v=>Math.exp(v-mx)),S=e.reduce((a,b)=>a+b);
+ const top=e.map((v,i)=>({l:labels[i],p:v/S})).sort((a,b)=>b.p-a.p).slice(0,3);
+ const sure=top[0].p>=.6;last={file,top};showGive(top);
+ let h=sure?'':'<p class="note bad"><b>AI chưa chắc chắn.</b> Ảnh có thể chưa rõ, hoặc cây và bệnh này chưa có trong dữ liệu. Hãy chụp gần một lá bệnh, hoặc dùng phần “Hỏi theo triệu chứng”.</p>';
+ h+=top.filter((t,i)=>i===0||t.p>=.1).map((t,i)=>{const d=entryFor(t.l);let d2=d;if(t.l==='bau_bi__phan_trang')d2={...d,name:'Phấn trắng (dưa, bí)'};return card(d2,`<span class="pct">${Math.round(t.p*100)}%</span>`,i===0&&sure)}).join('');
+ h+='<p class="note">AI hiện nhận ảnh tốt nhất với cà chua, dưa chuột, dưa hấu, đậu và bệnh phấn trắng; chưa nhận ảnh rau cải. Kết quả chỉ để tham khảo.</p>';
+ $('res').innerHTML=h;$('res').scrollIntoView({behavior:'smooth',block:'start'});
+}
+for(const id of['cam','pick'])$(id).addEventListener('change',e=>{run(e.target.files[0]).catch(err=>{$('res').innerHTML='<p class="note bad">Không đọc được ảnh: '+esc(err.message)+'</p>'});e.target.value=''});
+const dr=$('drop');dr.addEventListener('dragover',e=>e.preventDefault());dr.addEventListener('drop',e=>{e.preventDefault();run(e.dataTransfer.files[0])});
+
+// thu ảnh thật: xin đồng ý, thu nhỏ, gửi lên kho Supabase (chỉ được thêm, không đọc)
+const CFG=window.APP_CONFIG||{};const CAN=!!(CFG.SUPABASE_URL&&CFG.SUPABASE_ANON_KEY);
+function showGive(top){
+ if(!CAN)return;
+ const f=$('give');f.hidden=false;$('gok').checked=false;$('gbtn').disabled=true;$('gst').textContent='';$('gnote').value='';
+ const first=entryFor(top[0].l);
+ $('truth').innerHTML='<option value="khong_biet">Tôi không biết</option>'+Object.entries(CROPS).map(([c,n])=>`<optgroup label="${esc(n)}">`+D.filter(d=>d.crop===c).map(d=>`<option value="${esc(d.id)}">${esc(d.name)}</option>`).join('')+'</optgroup>').join('')+'<option value="khac">Bệnh khác hoặc cây khác</option>';
+ $('truth').value=first?first.id:'khong_biet';
+}
+$('gok').addEventListener('change',e=>{$('gbtn').disabled=!e.target.checked});
+async function shrink(file){
+ // vẽ lại lên canvas: bỏ thông tin EXIF (vị trí GPS, máy chụp)
+ const img=await createImageBitmap(file);const s=Math.min(1,512/Math.max(img.width,img.height));
+ const c=document.createElement('canvas');c.width=Math.round(img.width*s);c.height=Math.round(img.height*s);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+ return new Promise(r=>c.toBlob(r,'image/jpeg',.88));
+}
+$('give').addEventListener('submit',async e=>{
+ e.preventDefault();if(!last||!$('gok').checked||!CAN)return;
+ if(!navigator.onLine){$('gst').textContent='Bạn đang không có mạng. Hãy gửi lại khi có mạng.';return}
+ $('gbtn').disabled=true;$('gst').textContent='Đang gửi…';
+ const H={apikey:CFG.SUPABASE_ANON_KEY};
+ try{
+  const blob=await shrink(last.file);
+  const path=new Date().toISOString().slice(0,10)+'/'+crypto.randomUUID()+'.jpg';
+  let r=await fetch(`${CFG.SUPABASE_URL}/storage/v1/object/photos/${path}`,{method:'POST',headers:{...H,'Content-Type':'image/jpeg'},body:blob});
+  if(!r.ok)throw new Error('lưu ảnh '+r.status);
+  r=await fetch(`${CFG.SUPABASE_URL}/rest/v1/photos`,{method:'POST',headers:{...H,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({path,truth:$('truth').value,note:$('gnote').value.slice(0,200),ai:last.top.map(t=>({label:t.l,p:Math.round(t.p*1000)/1000})),app_version:'v3'})});
+  if(!r.ok)throw new Error('lưu thông tin '+r.status);
+  $('gst').textContent='Đã gửi. Cảm ơn bạn đã giúp AI chính xác hơn!';$('gok').checked=false;
+ }catch(err){$('gst').textContent='Không gửi được ('+(err&&err.message||err)+'). Thử lại sau.';$('gbtn').disabled=false}
+});
+// cài lên điện thoại + chạy khi không có mạng
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+let ip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;$('inst').hidden=false});
+$('inst').addEventListener('click',async()=>{if(!ip)return;ip.prompt();await ip.userChoice;ip=null;$('inst').hidden=true});
+
+Promise.all([fetch('diseases.json').then(r=>r.json()),fetch('labels.json').then(r=>r.json())]).then(([d,l])=>{D=d;labels=l;drawQuiz();drawLib();loadModel()}).catch(err=>{$('st').textContent='Lỗi tải dữ liệu: '+err.message});
+}
+</script>
+</body>
+</html>

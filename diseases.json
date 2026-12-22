@@ -1,0 +1,474 @@
+[
+{
+"id": "ca_chua__suong_mai",
+"crop": "ca_chua",
+"name": "Sương mai (mốc sương)",
+"cause": "Nấm noãn Phytophthora infestans",
+"symptoms": "Vết loang xanh xám, úng nước trên lá, lan rất nhanh; mặt dưới có mốc trắng; quả có mảng nâu cứng.",
+"when": "Trời mát 15–22°C, ẩm, sương nhiều.",
+"treat": "Ngắt bỏ lá bệnh, tránh tưới lên lá, làm giàn thông thoáng. Phun thuốc gốc đồng hoặc thuốc trừ nấm noãn khi bệnh mới xuất hiện.",
+"signs": [
+"vet_ung_nuoc",
+"moc_mat_duoi",
+"qua_thoi"
+]
+},
+{
+"id": "ca_chua__dom_vong",
+"crop": "ca_chua",
+"name": "Đốm vòng (bệnh úa sớm)",
+"cause": "Nấm Alternaria",
+"symptoms": "Đốm nâu có vòng đồng tâm như bia bắn, quầng vàng, bắt đầu từ lá già phía dưới.",
+"when": "Nóng ẩm, cây yếu, thiếu dinh dưỡng.",
+"treat": "Tỉa lá gốc, phủ rơm để đất không bắn lên lá, luân canh. Phun thuốc gốc đồng hoặc Mancozeb.",
+"signs": [
+"dom_tron_vong",
+"vang_la"
+]
+},
+{
+"id": "ca_chua__dom_la_septoria",
+"crop": "ca_chua",
+"name": "Đốm lá septoria",
+"cause": "Nấm Septoria lycopersici",
+"symptoms": "Nhiều đốm tròn nhỏ 2–3 mm, tâm xám trắng, viền nâu sẫm, có chấm đen ở tâm.",
+"when": "Mưa nhiều, tưới phun.",
+"treat": "Tỉa lá bệnh, tưới gốc, dọn sạch tàn dư. Phun thuốc gốc đồng.",
+"signs": [
+"dom_nho",
+"vang_la"
+]
+},
+{
+"id": "ca_chua__moc_la",
+"crop": "ca_chua",
+"name": "Mốc lá",
+"cause": "Nấm Passalora fulva",
+"symptoms": "Mặt trên lá có mảng vàng nhạt, mặt dưới có lớp mốc nâu ô liu như nhung.",
+"when": "Nhà lưới ẩm, độ ẩm trên 85%.",
+"treat": "Tăng thông gió, trồng thưa, tỉa lá. Chọn giống kháng.",
+"signs": [
+"moc_mat_duoi",
+"vang_la"
+]
+},
+{
+"id": "ca_chua__dom_vi_khuan",
+"crop": "ca_chua",
+"name": "Đốm vi khuẩn",
+"cause": "Vi khuẩn Xanthomonas",
+"symptoms": "Đốm nhỏ úng nước rồi chuyển đen, có quầng vàng; quả có vết sần nhỏ.",
+"when": "Mưa gió, tưới phun, hạt giống nhiễm.",
+"treat": "Dùng hạt sạch, không làm vườn khi lá ướt. Phun thuốc gốc đồng để hạn chế lây.",
+"signs": [
+"dom_nho",
+"vet_ung_nuoc",
+"qua_thoi"
+]
+},
+{
+"id": "ca_chua__xoan_vang_la",
+"crop": "ca_chua",
+"name": "Xoăn vàng lá (virus)",
+"cause": "Virus TYLCV, do bọ phấn trắng truyền",
+"symptoms": "Lá non nhỏ, mép cong lên, vàng; cây lùn, ít quả.",
+"when": "Mùa khô nóng, nhiều bọ phấn.",
+"treat": "Không có thuốc chữa: nhổ bỏ cây bệnh. Đặt bẫy dính vàng, dùng lưới chắn côn trùng, chọn giống kháng.",
+"signs": [
+"xoan_kham",
+"vang_la"
+]
+},
+{
+"id": "ca_chua__heo_xanh",
+"crop": "ca_chua",
+"name": "Héo xanh vi khuẩn",
+"cause": "Vi khuẩn Ralstonia solanacearum",
+"symptoms": "Cây héo đột ngột khi lá vẫn còn xanh; cắt ngang thân ngâm nước thấy dịch trắng đục chảy ra.",
+"when": "Đất nóng ẩm, trồng cà, ớt liên tục.",
+"treat": "Không có thuốc chữa: nhổ bỏ, rắc vôi chỗ trồng. Luân canh với lúa hoặc ngô, ghép gốc cà tím.",
+"signs": [
+"heo"
+],
+"noAI": true
+},
+{
+"id": "ca_chua__thoi_dit_qua",
+"crop": "ca_chua",
+"name": "Thối đít quả (không phải bệnh)",
+"cause": "Thiếu canxi, tưới không đều",
+"symptoms": "Đáy quả thâm đen, lõm, khô như da.",
+"when": "Đất lúc khô lúc ướt, bón nhiều đạm.",
+"treat": "Tưới đều, phủ gốc giữ ẩm, bổ sung canxi (vôi, vỏ trứng nghiền, canxi nitrat).",
+"signs": [
+"qua_thoi"
+],
+"noAI": true
+},
+{
+"id": "ca_chua__khoe",
+"crop": "ca_chua",
+"name": "Lá cà chua khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc. Nếu cây vẫn có vấn đề, thử hỏi theo triệu chứng hoặc chụp lại gần chỗ bị bệnh.",
+"signs": []
+},
+{
+"id": "dua_chuot__suong_mai",
+"crop": "dua_chuot",
+"name": "Sương mai",
+"cause": "Nấm noãn Pseudoperonospora cubensis",
+"symptoms": "Đốm vàng góc cạnh bị gân lá giới hạn, mặt dưới có mốc xám tím; lá cháy khô từ gốc lên.",
+"when": "Mát, ẩm, sương đêm.",
+"treat": "Tỉa lá bệnh, giàn thoáng, tưới gốc vào buổi sáng. Phun thuốc gốc đồng hoặc thuốc trừ nấm noãn sớm.",
+"signs": [
+"dom_goc_canh",
+"moc_mat_duoi",
+"vang_la"
+]
+},
+{
+"id": "dua_chuot__phan_trang",
+"crop": "dua_chuot",
+"name": "Phấn trắng",
+"cause": "Nấm Podosphaera xanthii",
+"symptoms": "Lớp bột trắng như phấn trên mặt lá và thân, lá vàng rồi khô.",
+"when": "Ban ngày khô hanh, ban đêm ẩm.",
+"treat": "Tỉa lá bệnh. Phun lưu huỳnh, hoặc baking soda pha loãng (1 thìa cà phê/1 lít nước) khi bệnh nhẹ.",
+"signs": [
+"bot_trang",
+"vang_la"
+],
+"ai": "bau_bi__phan_trang"
+},
+{
+"id": "dua_chuot__than_thu",
+"crop": "dua_chuot",
+"name": "Thán thư",
+"cause": "Nấm Colletotrichum",
+"symptoms": "Đốm tròn nâu, giữa khô rách thủng; quả có vết lõm sũng nước.",
+"when": "Mưa nhiều, nóng ẩm.",
+"treat": "Dọn tàn dư, luân canh. Phun thuốc gốc đồng hoặc Mancozeb.",
+"signs": [
+"dom_tron_vong",
+"la_thung",
+"qua_thoi"
+]
+},
+{
+"id": "dua_chuot__nut_than_chay_nhua",
+"crop": "dua_chuot",
+"name": "Nứt thân chảy nhựa",
+"cause": "Nấm Stagonosporopsis (Didymella bryoniae)",
+"symptoms": "Thân, gốc nứt, chảy nhựa nâu đỏ; lá có đốm nâu lớn lan từ mép vào.",
+"when": "Ẩm, tưới nhiều, vết thương khi tỉa.",
+"treat": "Giữ gốc khô, tỉa vào ngày nắng. Quét vôi hoặc thuốc gốc đồng lên vết nứt.",
+"signs": [
+"nut_chay_nhua",
+"dom_tron_vong"
+]
+},
+{
+"id": "dua_chuot__heo_vi_khuan",
+"crop": "dua_chuot",
+"name": "Héo vi khuẩn",
+"cause": "Vi khuẩn Erwinia tracheiphila, do bọ dưa truyền",
+"symptoms": "Dây héo rũ nhanh từng nhánh rồi cả cây; cắt thân thấy dịch nhớt kéo sợi.",
+"when": "Nhiều bọ dưa (bọ cánh cứng sọc, đốm).",
+"treat": "Không có thuốc chữa: nhổ bỏ cây bệnh. Trừ bọ dưa, che lưới khi cây còn nhỏ.",
+"signs": [
+"heo"
+]
+},
+{
+"id": "dua_chuot__thoi_bung_qua",
+"crop": "dua_chuot",
+"name": "Thối bụng quả",
+"cause": "Nấm Rhizoctonia solani",
+"symptoms": "Mặt quả chạm đất có vết nâu, lõm, thối khô.",
+"when": "Quả nằm trên đất ẩm.",
+"treat": "Làm giàn hoặc kê quả bằng rơm, không để quả chạm đất. Thu hoạch kịp thời.",
+"signs": [
+"qua_thoi"
+]
+},
+{
+"id": "dua_chuot__thoi_qua_pythium",
+"crop": "dua_chuot",
+"name": "Thối quả Pythium",
+"cause": "Nấm noãn Pythium",
+"symptoms": "Quả thối nhũn, úng nước, có lớp sợi nấm trắng bông.",
+"when": "Đất ngập, mưa kéo dài.",
+"treat": "Lên luống cao, thoát nước tốt, không để quả chạm đất. Bỏ quả thối khỏi vườn.",
+"signs": [
+"qua_thoi",
+"thoi_nhun"
+]
+},
+{
+"id": "dua_chuot__kham",
+"crop": "dua_chuot",
+"name": "Khảm lá virus",
+"cause": "Virus CMV, do rệp truyền",
+"symptoms": "Lá khảm xanh vàng loang lổ, nhăn; quả sần, méo.",
+"when": "Nhiều rệp.",
+"treat": "Không có thuốc chữa: nhổ cây bệnh, trừ rệp, làm sạch cỏ dại quanh vườn.",
+"signs": [
+"xoan_kham"
+],
+"noAI": true
+},
+{
+"id": "dua_chuot__fusarium",
+"crop": "dua_chuot",
+"name": "Héo vàng Fusarium",
+"cause": "Nấm Fusarium oxysporum",
+"symptoms": "Cây héo một bên rồi cả cây, mạch thân nâu khi cắt dọc.",
+"when": "Đất chua, trồng dưa liên tục.",
+"treat": "Nhổ bỏ, bón vôi. Bón phân chuồng ủ với Trichoderma, luân canh 3 năm.",
+"signs": [
+"heo",
+"vang_la"
+],
+"noAI": true
+},
+{
+"id": "dua_chuot__la_khoe",
+"crop": "dua_chuot",
+"name": "Lá dưa chuột khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc.",
+"signs": []
+},
+{
+"id": "dua_chuot__qua_khoe",
+"crop": "dua_chuot",
+"name": "Quả dưa chuột khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc.",
+"signs": []
+},
+{
+"id": "dua__nut_than",
+"crop": "dua",
+"name": "Nứt thân chảy nhựa (chảy gôm)",
+"cause": "Nấm Stagonosporopsis (Didymella bryoniae)",
+"symptoms": "Thân, gốc nứt, chảy nhựa nâu đỏ như hổ phách; lá có đốm nâu lớn từ mép vào.",
+"when": "Nhà màng ẩm, tưới nhiều, vết thương khi tỉa.",
+"treat": "Giữ gốc khô, tỉa vào ngày nắng. Quét vôi hoặc thuốc gốc đồng lên vết nứt.",
+"signs": [
+"nut_chay_nhua",
+"dom_tron_vong"
+],
+"ai": "dua_chuot__nut_than_chay_nhua"
+},
+{
+"id": "dua__than_thu",
+"crop": "dua",
+"name": "Thán thư",
+"cause": "Nấm Colletotrichum",
+"symptoms": "Lá đốm nâu đen; quả có vết lõm tròn, ướt, có chấm hồng cam khi ẩm.",
+"when": "Mưa nhiều.",
+"treat": "Dọn tàn dư, luân canh, kê quả khỏi mặt đất bằng rơm. Phun thuốc gốc đồng hoặc Mancozeb.",
+"signs": [
+"dom_tron_vong",
+"qua_thoi"
+],
+"ai": "dua_hau__than_thu"
+},
+{
+"id": "dua__fusarium",
+"crop": "dua",
+"name": "Héo rũ Fusarium",
+"cause": "Nấm Fusarium oxysporum",
+"symptoms": "Dây héo rũ ban ngày, hồi lại ban đêm, sau đó chết hẳn.",
+"when": "Đất trồng dưa liên tục.",
+"treat": "Ghép gốc bầu hoặc bí, luân canh dài, bón Trichoderma.",
+"signs": [
+"heo"
+],
+"noAI": true
+},
+{
+"id": "dua__suong_mai",
+"crop": "dua",
+"name": "Sương mai",
+"cause": "Nấm noãn Pseudoperonospora cubensis",
+"symptoms": "Đốm vàng góc cạnh theo gân lá, mặt dưới có mốc xám tím. Dưa lưới rất mẫn cảm.",
+"when": "Mát, ẩm.",
+"treat": "Tỉa lá bệnh, tưới gốc, giàn thoáng. Phun thuốc gốc đồng hoặc thuốc trừ nấm noãn sớm.",
+"signs": [
+"dom_goc_canh",
+"moc_mat_duoi",
+"vang_la"
+],
+"ai": "dua_hau__suong_mai"
+},
+{
+"id": "dua__phan_trang",
+"crop": "dua",
+"name": "Phấn trắng",
+"cause": "Nấm Podosphaera xanthii",
+"symptoms": "Lớp bột trắng trên lá và thân; nặng nhất ở dưa lưới trong nhà màng.",
+"when": "Nhà màng thiếu thông gió.",
+"treat": "Tỉa lá bệnh, tăng thông gió. Phun lưu huỳnh hoặc baking soda pha loãng.",
+"signs": [
+"bot_trang",
+"vang_la"
+],
+"ai": "bau_bi__phan_trang"
+},
+{
+"id": "dua__kham",
+"crop": "dua",
+"name": "Khảm virus",
+"cause": "Virus WMV, PRSV-W, ZYMV, do rệp truyền",
+"symptoms": "Lá khảm, biến dạng, mép xoăn; quả sần, loang màu.",
+"when": "Nhiều rệp.",
+"treat": "Không có thuốc chữa: nhổ cây bệnh, che lưới chắn côn trùng, trừ rệp.",
+"signs": [
+"xoan_kham"
+],
+"ai": "dua_hau__kham_virus"
+},
+{
+"id": "dua_hau__khoe",
+"crop": "dua",
+"name": "Lá dưa hấu khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc.",
+"signs": []
+},
+{
+"id": "cai__thoi_den",
+"crop": "cai",
+"name": "Thối đen gân lá",
+"cause": "Vi khuẩn Xanthomonas campestris",
+"symptoms": "Vết vàng hình chữ V từ mép lá vào, gân lá chuyển đen.",
+"when": "Nóng ẩm, mưa, hạt giống nhiễm.",
+"treat": "Dùng hạt sạch hoặc ngâm nước ấm 50°C trong 25 phút. Luân canh 2–3 năm, nhổ cây bệnh.",
+"signs": [
+"vang_la",
+"dom_goc_canh"
+],
+"noAI": true
+},
+{
+"id": "cai__thoi_nhun",
+"crop": "cai",
+"name": "Thối nhũn vi khuẩn",
+"cause": "Vi khuẩn Pectobacterium",
+"symptoms": "Bắp, thân nhũn nước, có mùi hôi khó chịu.",
+"when": "Úng nước, vết thương do sâu.",
+"treat": "Lên luống cao thoát nước, hạn chế vết thương. Nhổ bỏ cây thối.",
+"signs": [
+"thoi_nhun"
+],
+"noAI": true
+},
+{
+"id": "cai__dom_den",
+"crop": "cai",
+"name": "Đốm đen lá",
+"cause": "Nấm Alternaria brassicae",
+"symptoms": "Đốm tròn nâu đen có vòng đồng tâm, nhiều đốm liền nhau làm cháy lá.",
+"when": "Ẩm, sương nhiều.",
+"treat": "Tỉa lá già, dọn tàn dư. Phun thuốc gốc đồng.",
+"signs": [
+"dom_tron_vong"
+],
+"noAI": true
+},
+{
+"id": "cai__suong_mai",
+"crop": "cai",
+"name": "Sương mai",
+"cause": "Nấm noãn Hyaloperonospora",
+"symptoms": "Đốm vàng mặt trên lá, mặt dưới có mốc trắng xám.",
+"when": "Mát, ẩm.",
+"treat": "Trồng thưa, tưới gốc. Phun thuốc gốc đồng khi bệnh mới xuất hiện.",
+"signs": [
+"moc_mat_duoi",
+"vang_la"
+],
+"noAI": true
+},
+{
+"id": "cai__sau_to",
+"crop": "cai",
+"name": "Sâu tơ, bọ nhảy",
+"cause": "Côn trùng",
+"symptoms": "Lá thủng lỗ nhỏ hoặc chỉ còn lớp biểu bì mỏng như cửa sổ; sâu nhỏ xanh, động là búng mình nhả tơ.",
+"when": "Mùa khô, trồng cải liên tục.",
+"treat": "Lưới chắn côn trùng, bẫy dính vàng. Phun thuốc sinh học Bt hoặc chế phẩm neem.",
+"signs": [
+"la_thung"
+],
+"noAI": true
+},
+{
+"id": "dau__gi_sat",
+"crop": "dau",
+"name": "Gỉ sắt",
+"cause": "Nấm Uromyces",
+"symptoms": "Mụn nhỏ màu nâu đỏ như gỉ sắt ở mặt dưới lá, sờ thấy bột.",
+"when": "Ẩm, sương nhiều, ban ngày ấm.",
+"treat": "Tỉa lá bệnh, trồng thưa. Phun lưu huỳnh hoặc thuốc trừ gỉ sắt.",
+"signs": [
+"mun_gi_sat",
+"vang_la"
+]
+},
+{
+"id": "dau__dom_la_goc",
+"crop": "dau",
+"name": "Đốm lá góc",
+"cause": "Nấm Pseudocercospora griseola",
+"symptoms": "Đốm nâu xám có góc cạnh, bị gân lá giới hạn.",
+"when": "Mát, ẩm.",
+"treat": "Dùng hạt sạch, luân canh 2 năm, dọn tàn dư.",
+"signs": [
+"dom_goc_canh"
+]
+},
+{
+"id": "dau__than_thu",
+"crop": "dau",
+"name": "Thán thư",
+"cause": "Nấm Colletotrichum lindemuthianum",
+"symptoms": "Gân mặt dưới lá đỏ nâu sẫm; quả có vết lõm nâu đen, viền đỏ.",
+"when": "Mưa, mát.",
+"treat": "Hạt sạch, không làm vườn khi lá ướt. Phun thuốc gốc đồng.",
+"signs": [
+"qua_thoi",
+"dom_tron_vong"
+],
+"noAI": true
+},
+{
+"id": "dau__kham",
+"crop": "dau",
+"name": "Khảm virus",
+"cause": "Virus BCMV và các virus khảm khác, do rệp truyền",
+"symptoms": "Lá khảm xanh đậm xen xanh nhạt, nhăn, cuộn xuống; cây còi.",
+"when": "Nhiều rệp, hạt giống nhiễm.",
+"treat": "Không có thuốc chữa: nhổ cây bệnh, trừ rệp, dùng giống kháng.",
+"signs": [
+"xoan_kham"
+],
+"noAI": true
+},
+{
+"id": "dau__khoe",
+"crop": "dau",
+"name": "Lá đậu khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc.",
+"signs": []
+}
+]

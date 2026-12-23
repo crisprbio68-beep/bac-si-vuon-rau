@@ -1,0 +1,618 @@
+{
+ "labels": [
+  "bo_bau_vang",
+  "bo_nhay",
+  "bo_phan_trang",
+  "bo_rua_an_la",
+  "bo_rua_co_ich",
+  "bo_tri",
+  "bo_xit",
+  "buom_ngai",
+  "chau_chau",
+  "con_vat_khac",
+  "doi_duc_la",
+  "khong_co_sau",
+  "nhen_do",
+  "oc_sen",
+  "rep_muoi",
+  "rep_sap",
+  "ruoi_duc_qua",
+  "sau_buom_trang",
+  "sau_duc_la_ca_chua",
+  "sau_non"
+ ],
+ "n_train": 19133,
+ "test": {
+  "n": 1990,
+  "top1": 0.8467,
+  "top3": 0.9382,
+  "per_class": {
+   "bo_bau_vang": {
+    "n": 99,
+    "recall": 0.899,
+    "top3": 0.97,
+    "nham": [
+     [
+      "khong_co_sau",
+      3
+     ],
+     [
+      "bo_rua_an_la",
+      2
+     ]
+    ]
+   },
+   "bo_nhay": {
+    "n": 92,
+    "recall": 0.957,
+    "top3": 0.978,
+    "nham": [
+     [
+      "khong_co_sau",
+      3
+     ],
+     [
+      "ruoi_duc_qua",
+      1
+     ]
+    ]
+   },
+   "bo_phan_trang": {
+    "n": 95,
+    "recall": 0.821,
+    "top3": 0.947,
+    "nham": [
+     [
+      "rep_sap",
+      6
+     ],
+     [
+      "rep_muoi",
+      3
+     ]
+    ]
+   },
+   "bo_rua_an_la": {
+    "n": 82,
+    "recall": 0.878,
+    "top3": 0.976,
+    "nham": [
+     [
+      "bo_rua_co_ich",
+      5
+     ],
+     [
+      "khong_co_sau",
+      2
+     ]
+    ]
+   },
+   "bo_rua_co_ich": {
+    "n": 79,
+    "recall": 0.797,
+    "top3": 0.911,
+    "nham": [
+     [
+      "bo_rua_an_la",
+      6
+     ],
+     [
+      "con_vat_khac",
+      3
+     ]
+    ]
+   },
+   "bo_tri": {
+    "n": 92,
+    "recall": 0.859,
+    "top3": 0.957,
+    "nham": [
+     [
+      "khong_co_sau",
+      4
+     ],
+     [
+      "nhen_do",
+      3
+     ]
+    ]
+   },
+   "bo_xit": {
+    "n": 130,
+    "recall": 0.8,
+    "top3": 0.908,
+    "nham": [
+     [
+      "chau_chau",
+      7
+     ],
+     [
+      "rep_muoi",
+      6
+     ]
+    ]
+   },
+   "buom_ngai": {
+    "n": 105,
+    "recall": 0.905,
+    "top3": 0.962,
+    "nham": [
+     [
+      "bo_xit",
+      3
+     ],
+     [
+      "chau_chau",
+      3
+     ]
+    ]
+   },
+   "chau_chau": {
+    "n": 108,
+    "recall": 0.824,
+    "top3": 0.935,
+    "nham": [
+     [
+      "bo_xit",
+      7
+     ],
+     [
+      "con_vat_khac",
+      5
+     ]
+    ]
+   },
+   "con_vat_khac": {
+    "n": 120,
+    "recall": 0.617,
+    "top3": 0.825,
+    "nham": [
+     [
+      "bo_xit",
+      9
+     ],
+     [
+      "chau_chau",
+      7
+     ]
+    ]
+   },
+   "doi_duc_la": {
+    "n": 92,
+    "recall": 0.87,
+    "top3": 0.946,
+    "nham": [
+     [
+      "khong_co_sau",
+      7
+     ],
+     [
+      "rep_muoi",
+      2
+     ]
+    ]
+   },
+   "khong_co_sau": {
+    "n": 270,
+    "recall": 0.9,
+    "top3": 0.978,
+    "nham": [
+     [
+      "nhen_do",
+      6
+     ],
+     [
+      "con_vat_khac",
+      3
+     ]
+    ]
+   },
+   "nhen_do": {
+    "n": 122,
+    "recall": 0.869,
+    "top3": 0.959,
+    "nham": [
+     [
+      "bo_tri",
+      5
+     ],
+     [
+      "khong_co_sau",
+      3
+     ]
+    ]
+   },
+   "oc_sen": {
+    "n": 88,
+    "recall": 0.909,
+    "top3": 0.955,
+    "nham": [
+     [
+      "khong_co_sau",
+      3
+     ],
+     [
+      "bo_phan_trang",
+      2
+     ]
+    ]
+   },
+   "rep_muoi": {
+    "n": 128,
+    "recall": 0.68,
+    "top3": 0.875,
+    "nham": [
+     [
+      "khong_co_sau",
+      10
+     ],
+     [
+      "rep_sap",
+      5
+     ]
+    ]
+   },
+   "rep_sap": {
+    "n": 68,
+    "recall": 0.868,
+    "top3": 0.897,
+    "nham": [
+     [
+      "doi_duc_la",
+      2
+     ],
+     [
+      "rep_muoi",
+      2
+     ]
+    ]
+   },
+   "ruoi_duc_qua": {
+    "n": 83,
+    "recall": 0.928,
+    "top3": 0.952,
+    "nham": [
+     [
+      "rep_muoi",
+      2
+     ],
+     [
+      "bo_nhay",
+      1
+     ]
+    ]
+   },
+   "sau_buom_trang": {
+    "n": 74,
+    "recall": 0.932,
+    "top3": 0.959,
+    "nham": [
+     [
+      "khong_co_sau",
+      2
+     ],
+     [
+      "oc_sen",
+      1
+     ]
+    ]
+   },
+   "sau_duc_la_ca_chua": {
+    "n": 4,
+    "recall": 0.0,
+    "top3": 0.75,
+    "nham": [
+     [
+      "sau_non",
+      2
+     ],
+     [
+      "doi_duc_la",
+      1
+     ]
+    ]
+   },
+   "sau_non": {
+    "n": 59,
+    "recall": 0.898,
+    "top3": 0.915,
+    "nham": [
+     [
+      "rep_muoi",
+      2
+     ],
+     [
+      "doi_duc_la",
+      1
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.8658,
+  "ti_le_chac_chan": 0.844,
+  "dung_khi_chac_chan": 0.9226
+ },
+ "plantdoc_test": {
+  "n": 236,
+  "top1": 0.9619,
+  "top3": 1.0,
+  "per_class": {
+   "khong_co_sau": {
+    "n": 236,
+    "recall": 0.962,
+    "top3": 1.0,
+    "nham": [
+     [
+      "doi_duc_la",
+      7
+     ],
+     [
+      "nhen_do",
+      2
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.0593,
+  "ti_le_chac_chan": 0.924,
+  "dung_khi_chac_chan": 0.9771
+ },
+ "tuta_farm_moi": {
+  "n": 122,
+  "top1": 0.9262,
+  "top3": 1.0,
+  "per_class": {
+   "khong_co_sau": {
+    "n": 52,
+    "recall": 0.923,
+    "top3": 1.0,
+    "nham": [
+     [
+      "sau_duc_la_ca_chua",
+      4
+     ]
+    ]
+   },
+   "sau_duc_la_ca_chua": {
+    "n": 70,
+    "recall": 0.929,
+    "top3": 1.0,
+    "nham": [
+     [
+      "khong_co_sau",
+      5
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.5738,
+  "ti_le_chac_chan": 0.91,
+  "dung_khi_chac_chan": 0.9279
+ },
+ "ip102": {
+  "n": 2057,
+  "top1": 0.5654,
+  "top3": 0.7701,
+  "per_class": {
+   "bo_nhay": {
+    "n": 210,
+    "recall": 0.743,
+    "top3": 0.938,
+    "nham": [
+     [
+      "khong_co_sau",
+      20
+     ],
+     [
+      "bo_bau_vang",
+      15
+     ]
+    ]
+   },
+   "bo_phan_trang": {
+    "n": 209,
+    "recall": 0.627,
+    "top3": 0.861,
+    "nham": [
+     [
+      "khong_co_sau",
+      35
+     ],
+     [
+      "nhen_do",
+      15
+     ]
+    ]
+   },
+   "bo_tri": {
+    "n": 350,
+    "recall": 0.406,
+    "top3": 0.574,
+    "nham": [
+     [
+      "khong_co_sau",
+      113
+     ],
+     [
+      "rep_muoi",
+      22
+     ]
+    ]
+   },
+   "nhen_do": {
+    "n": 193,
+    "recall": 0.404,
+    "top3": 0.668,
+    "nham": [
+     [
+      "khong_co_sau",
+      25
+     ],
+     [
+      "con_vat_khac",
+      25
+     ]
+    ]
+   },
+   "rep_muoi": {
+    "n": 625,
+    "recall": 0.469,
+    "top3": 0.734,
+    "nham": [
+     [
+      "khong_co_sau",
+      108
+     ],
+     [
+      "bo_xit",
+      47
+     ]
+    ]
+   },
+   "rep_sap": {
+    "n": 99,
+    "recall": 0.616,
+    "top3": 0.899,
+    "nham": [
+     [
+      "rep_muoi",
+      23
+     ],
+     [
+      "khong_co_sau",
+      11
+     ]
+    ]
+   },
+   "ruoi_duc_qua": {
+    "n": 184,
+    "recall": 0.663,
+    "top3": 0.788,
+    "nham": [
+     [
+      "khong_co_sau",
+      25
+     ],
+     [
+      "bo_tri",
+      7
+     ]
+    ]
+   },
+   "sau_buom_trang": {
+    "n": 187,
+    "recall": 0.963,
+    "top3": 0.984,
+    "nham": [
+     [
+      "sau_non",
+      2
+     ],
+     [
+      "chau_chau",
+      1
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.8935,
+  "ti_le_chac_chan": 0.642,
+  "dung_khi_chac_chan": 0.7192
+ },
+ "ip102_sau_buom": {
+  "n": 630,
+  "top1": 0.3762,
+  "top3": 0.5508,
+  "per_class": {
+   "sau_non": {
+    "n": 630,
+    "recall": 0.376,
+    "top3": 0.551,
+    "nham": [
+     [
+      "khong_co_sau",
+      116
+     ],
+     [
+      "buom_ngai",
+      113
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.8651,
+  "ti_le_chac_chan": 0.652,
+  "dung_khi_chac_chan": 0.4696
+ },
+ "dua_chuot_lop_moi": {
+  "n": 300,
+  "top1": 0.9867,
+  "top3": 0.9967,
+  "per_class": {
+   "khong_co_sau": {
+    "n": 300,
+    "recall": 0.987,
+    "top3": 0.997,
+    "nham": [
+     [
+      "oc_sen",
+      2
+     ],
+     [
+      "sau_non",
+      1
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.0933,
+  "ti_le_chac_chan": 0.86,
+  "dung_khi_chac_chan": 1.0
+ },
+ "sup_lo_bo_moi": {
+  "n": 164,
+  "top1": 0.75,
+  "top3": 0.9634,
+  "per_class": {
+   "khong_co_sau": {
+    "n": 164,
+    "recall": 0.75,
+    "top3": 0.963,
+    "nham": [
+     [
+      "con_vat_khac",
+      12
+     ],
+     [
+      "doi_duc_la",
+      12
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.5305,
+  "ti_le_chac_chan": 0.354,
+  "dung_khi_chac_chan": 0.8621
+ },
+ "dau_ibean_test": {
+  "n": 128,
+  "top1": 0.9922,
+  "top3": 0.9922,
+  "per_class": {
+   "khong_co_sau": {
+    "n": 128,
+    "recall": 0.992,
+    "top3": 0.992,
+    "nham": [
+     [
+      "rep_muoi",
+      1
+     ]
+    ]
+   }
+  },
+  "co_sau_theo_mo_hinh": 0.0156,
+  "ti_le_chac_chan": 0.984,
+  "dung_khi_chac_chan": 1.0
+ }
+}

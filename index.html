@@ -48,6 +48,8 @@ dl{margin:0}dt{font-weight:600;margin-top:8px}dd{margin:0}
 .chip[aria-pressed=true]{border-color:var(--leaf);background:var(--leafbg);color:var(--ink);font-weight:700}
 h2{font-size:24px;line-height:1.15;margin:0 0 6px}
 input[type=search]{width:100%;font:16px inherit;font-family:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+h3.gh{font-size:16px;margin:4px 0 0}
+.tag.pest{background:light-dark(#fdeedd,#3a2812);color:light-dark(#8f4700,#ffb66b)}
 details summary{cursor:pointer;font-weight:600;color:var(--leaf);margin-top:8px}
 .tag{display:inline-block;font-size:13px;border-radius:6px;padding:1px 8px;background:var(--leafbg);color:var(--leaf);font-weight:600;margin-right:6px}
 select,#gnote{width:100%;font:16px inherit;font-family:inherit;min-height:48px;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin:4px 0 12px}
@@ -61,10 +63,10 @@ footer{color:var(--soft);font-size:13px;padding:0 16px 30px}
 <body>
 <header><div class="wrap">
 <h1>Bác sĩ vườn rau</h1>
-<p>Chẩn đoán bệnh cà chua, dưa chuột, dưa hấu, dưa lưới, cải và đậu. Miễn phí, dùng được cả khi không có mạng. <button id="inst" class="alt" hidden style="min-height:40px;background:#fff;color:#1f7a3a;border-color:#fff;margin-left:6px">Cài lên điện thoại</button></p>
+<p>Nhận biết bệnh, sâu và dịch hại trên cà chua, dưa chuột, dưa hấu, dưa lưới, cải và đậu. Miễn phí, dùng được cả khi không có mạng. <button id="inst" class="alt" hidden style="min-height:40px;background:#fff;color:#1f7a3a;border-color:#fff;margin-left:6px">Cài lên điện thoại</button></p>
 <nav aria-label="Chức năng">
 <a href="#chup" data-v="chup">Chụp ảnh</a>
-<a href="#hoi" data-v="hoi">Triệu chứng</a>
+<a href="#hoi" data-v="hoi">Dấu hiệu</a>
 <a href="#thu-vien" data-v="thu-vien">Thư viện</a>
 </nav></div></header>
 <main class="wrap">
@@ -72,8 +74,8 @@ footer{color:var(--soft);font-size:13px;padding:0 16px 30px}
 <section id="v-chup">
 <div class="drop" id="drop">
 <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 108C60 70 60 50 60 40" stroke="#2e7d32" stroke-width="5" fill="none"/><path d="M60 62C30 66 16 44 18 22c26-2 44 12 42 40z" fill="#4caf50"/><path d="M60 52c26 2 40-16 40-38-24 0-42 12-40 38z" fill="#66bb6a"/><circle cx="34" cy="38" r="5" fill="#8d6e3a"/><circle cx="44" cy="48" r="3.5" fill="#8d6e3a"/><circle cx="80" cy="30" r="4" fill="#8d6e3a"/></svg>
-<h2>Chụp lá hoặc quả bị bệnh</h2>
-<p style="margin:0">Chụp gần, rõ một lá, đủ sáng. AI chạy ngay trên máy của bạn.</p>
+<h2>Chụp lá, quả bị bệnh hoặc con sâu</h2>
+<p style="margin:0">Chụp gần, rõ một lá hoặc một con sâu, đủ sáng. AI chạy ngay trên máy của bạn.</p>
 <div class="btns">
 <label class="btn">Chụp ảnh<input type="file" id="cam" accept="image/*" capture="environment"></label>
 <label class="btn alt">Chọn ảnh có sẵn<input type="file" id="pick" accept="image/*"></label>
@@ -85,8 +87,8 @@ footer{color:var(--soft);font-size:13px;padding:0 16px 30px}
 <div class="res" id="res"></div>
 <form class="card" id="give" hidden>
 <h3>Giúp AI chính xác hơn</h3>
-<p class="meta">Gửi ảnh này kèm bệnh đúng để huấn luyện lại AI. Ảnh được thu nhỏ, không kèm tên hay vị trí của bạn.</p>
-<label for="truth"><b>Bệnh đúng là</b></label>
+<p class="meta">Gửi ảnh này kèm tên bệnh hoặc sâu đúng để huấn luyện lại AI. Ảnh được thu nhỏ, không kèm tên hay vị trí của bạn.</p>
+<label for="truth"><b>Bệnh hoặc sâu đúng là</b></label>
 <select id="truth"></select>
 <label for="gnote"><b>Ghi chú</b> (không bắt buộc)</label>
 <input id="gnote" maxlength="200" placeholder="Ví dụ: giống dưa lưới Taki, trồng nhà màng">
@@ -100,30 +102,34 @@ footer{color:var(--soft);font-size:13px;padding:0 16px 30px}
 <h2>Cây của bạn bị gì?</h2>
 <p class="meta">Chọn loại cây, rồi chọn những dấu hiệu bạn thấy.</p>
 <div class="chips" id="crops"></div>
-<div class="chips" id="signs"></div>
+<div id="signs"></div>
 <div class="res" id="qres"></div>
 </section>
 
 <section id="v-thu-vien" hidden>
-<h2>Thư viện bệnh</h2>
+<h2>Thư viện bệnh và sâu hại</h2>
 <p class="meta" id="libcount"></p>
+<div class="chips" id="lkinds"></div>
 <div class="chips" id="lcrops"></div>
-<input type="search" id="q" placeholder="Tìm bệnh, ví dụ: sương mai" aria-label="Tìm bệnh">
+<input type="search" id="q" placeholder="Tìm bệnh hoặc sâu, ví dụ: rệp" aria-label="Tìm bệnh hoặc sâu">
 <div class="res" id="lib"></div>
 </section>
 </main>
-<footer class="wrap">Kết quả chỉ để tham khảo. Hãy hỏi cán bộ khuyến nông khi bệnh lan rộng. Khi dùng thuốc, đọc kỹ nhãn và giữ đủ thời gian cách ly trước khi thu hoạch. Dữ liệu ảnh: PlantVillage, PlantDoc, iBean (Makerere AI Lab), Cucumber Disease Recognition Dataset (CC BY 4.0).</footer>
+<footer class="wrap">Kết quả chỉ để tham khảo. Hãy hỏi cán bộ khuyến nông khi bệnh lan rộng. Khi dùng thuốc, đọc kỹ nhãn và giữ đủ thời gian cách ly trước khi thu hoạch. Dữ liệu ảnh: PlantVillage, PlantDoc, iBean (Makerere AI Lab), Cucumber Disease Recognition Dataset (CC BY 4.0), TomatoEbola, Comprehensive Vegetable Leaf Disease Image Collection (CC BY 4.0), và ảnh sâu, côn trùng của cộng đồng iNaturalist (<a href="anh-inaturalist.txt" style="color:inherit">danh sách tác giả</a>).</footer>
 
 <script src="lib/ort.wasm.min.js"></script>
 <script>
 {
 const CROPS={ca_chua:'Cà chua',dua_chuot:'Dưa chuột',dua:'Dưa hấu, dưa lưới',cai:'Các loại cải',dau:'Các loại đậu'};
-const SIGNS={dom_tron_vong:'Đốm tròn có vòng',dom_nho:'Nhiều đốm nhỏ li ti',dom_goc_canh:'Đốm góc cạnh theo gân lá',vet_ung_nuoc:'Vết loang úng nước',moc_mat_duoi:'Mốc ở mặt dưới lá',bot_trang:'Lớp bột trắng trên lá',mun_gi_sat:'Mụn bột nâu đỏ',vang_la:'Lá vàng',xoan_kham:'Lá xoăn, khảm, biến dạng',heo:'Cây héo',nut_chay_nhua:'Thân nứt, chảy nhựa',thoi_nhun:'Thối nhũn, mùi hôi',qua_thoi:'Quả có vết thối, lõm',la_thung:'Lá thủng lỗ, bị ăn'};
+const SIGNS={dom_tron_vong:'Đốm tròn có vòng',dom_nho:'Nhiều đốm nhỏ li ti',dom_goc_canh:'Đốm góc cạnh theo gân lá',vet_ung_nuoc:'Vết loang úng nước',moc_mat_duoi:'Mốc ở mặt dưới lá',bot_trang:'Lớp bột trắng trên lá',mun_gi_sat:'Mụn bột nâu đỏ',vang_la:'Lá vàng',xoan_kham:'Lá xoăn, khảm, biến dạng',heo:'Cây héo',nut_chay_nhua:'Thân nứt, chảy nhựa',thoi_nhun:'Thối nhũn, mùi hôi',qua_thoi:'Quả có vết thối, lõm',la_thung:'Lá thủng lỗ, bị ăn',lo_li_ti:'Lá đầy lỗ tròn nhỏ như kim châm',cham_bac:'Lá lấm tấm chấm vàng, trắng bạc',duong_ngoan_ngoeo:'Đường ngoằn ngoèo, mảng trong trên lá',la_cuon_to:'Lá, hoa bị cuốn, kết tơ',muoi_den:'Lá dính mật, có muội đen',cay_con_dut:'Cây con bị cắn đứt',than_sung:'Gốc thân sưng, nứt',qua_duc:'Quả bị đục lỗ, có phân sâu',qua_doi:'Quả có dòi, vết chích, rụng non',qua_dom_meo:'Quả có đốm chích, méo'};
+const PSIGNS={thay_sau:'Con sâu',con_nho_bam:'Đám con nhỏ li ti bám ngọn, dưới lá',bay_trang:'Côn trùng trắng nhỏ bay lên khi rung cây',bo_canh_cung:'Bọ cánh cứng, bọ xít',bong_trang:'Cụm trắng như bông',to_nhen:'Tơ mỏng như mạng nhện',vet_nhot:'Vệt nhớt bóng'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-let D=[],labels=[],last=null,sess=null,crop='ca_chua',lcrop='',picked=new Set();
+let D=[],labels=[],plabels=[],last=null,sess=null,psess=null,crop='ca_chua',lcrop='',lkind='',picked=new Set();
 
-const card=(d,extra='',top=false)=>`<article class="card${top?' top':''}">${extra}<h3>${esc(d.name)}</h3><p class="meta"><span class="tag">${esc(CROPS[d.crop])}</span>${d.cause?esc(d.cause):''}</p><dl>${d.healthy?'':`<dt>Triệu chứng</dt><dd>${esc(d.symptoms)}</dd><dt>Dễ phát sinh khi</dt><dd>${esc(d.when)}</dd>`}<dt>${d.healthy?'Gợi ý':'Cách xử lý'}</dt><dd>${esc(d.treat)}</dd></dl></article>`;
+const KIND={benh:'Bệnh',sau:'Sâu, dịch hại',ich:'Có ích'},KINDALL={...KIND,khac:'Côn trùng, con vật'};
+const cropsOf=d=>d.crops.length===5?'Mọi cây':d.crops.map(c=>CROPS[c]).join(' · ');
+const card=(d,extra='',top=false)=>`<article class="card${top?' top':''}">${extra}<h3>${esc(d.name)}</h3><p class="meta"><span class="tag${d.kind==='sau'?' pest':''}">${KINDALL[d.kind]}</span><span class="tag">${esc(cropsOf(d))}</span>${d.cause?esc(d.cause):''}</p><dl>${d.healthy?'':`<dt>${d.kind==='benh'?'Triệu chứng':'Nhận biết'}</dt><dd>${esc(d.symptoms)}</dd>${d.when?`<dt>${d.kind==='ich'?'Hay gặp khi':'Dễ phát sinh khi'}</dt><dd>${esc(d.when)}</dd>`:''}`}<dt>${d.healthy||d.kind==='ich'?'Gợi ý':'Cách xử lý'}</dt><dd>${esc(d.treat)}</dd></dl></article>`;
 
 // views
 const show=()=>{const v=(location.hash.slice(1))||'chup';for(const k of['chup','hoi','thu-vien']){$('v-'+k).hidden=k!==v;const a=document.querySelector(`nav a[data-v="${k}"]`);k===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')}};
@@ -132,38 +138,48 @@ addEventListener('hashchange',show);show();
 // symptom quiz
 const drawQuiz=()=>{
  $('crops').innerHTML=Object.entries(CROPS).map(([k,v])=>`<button class="chip" data-c="${k}" aria-pressed="${k===crop}">${v}</button>`).join('');
- const avail=new Set(D.filter(d=>d.crop===crop).flatMap(d=>d.signs));
- $('signs').innerHTML=Object.entries(SIGNS).filter(([k])=>avail.has(k)).map(([k,v])=>`<button class="chip" data-s="${k}" aria-pressed="${picked.has(k)}">${v}</button>`).join('');
- if(!picked.size){$('qres').innerHTML='<p class="meta">Chọn ít nhất một dấu hiệu để xem các bệnh có thể gặp.</p>';return}
- const r=D.filter(d=>d.crop===crop&&!d.healthy).map(d=>({d,s:d.signs.filter(x=>picked.has(x)).length/Math.max(picked.size,d.signs.length)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,4);
- $('qres').innerHTML=r.length?r.map((x,i)=>card(x.d,`<span class="pct">${Math.round(x.s*100)}% khớp</span>`,i===0)).join(''):'<p class="note">Không có bệnh nào trong thư viện khớp các dấu hiệu này. Hãy thử chụp ảnh hoặc hỏi cán bộ khuyến nông.</p>';
+ const avail=new Set(D.filter(d=>d.crops.includes(crop)).flatMap(d=>d.signs));
+ const chips=o=>Object.entries(o).filter(([k])=>avail.has(k)).map(([k,v])=>`<button class="chip" data-s="${k}" aria-pressed="${picked.has(k)}">${v}</button>`).join('');
+ $('signs').innerHTML=`<h3 class="gh">Trên cây</h3><div class="chips">${chips(SIGNS)}</div><h3 class="gh">Bạn có thấy con gì không?</h3><div class="chips">${chips(PSIGNS)}</div>`;
+ if(!picked.size){$('qres').innerHTML='<p class="meta">Chọn ít nhất một dấu hiệu để xem bệnh hoặc sâu hại có thể gặp.</p>';return}
+ const r=D.filter(d=>d.crops.includes(crop)&&!d.healthy&&!d.aiOnly).map(d=>({d,s:d.signs.filter(x=>picked.has(x)).length/Math.max(picked.size,d.signs.length)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,5);
+ $('qres').innerHTML=r.length?r.map((x,i)=>card(x.d,`<span class="pct">${Math.round(x.s*100)}% khớp</span>`,i===0)).join(''):'<p class="note">Không có bệnh hay sâu nào trong thư viện khớp các dấu hiệu này. Hãy thử chụp ảnh hoặc hỏi cán bộ khuyến nông.</p>';
 };
 $('crops').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){crop=c.dataset.c;picked.clear();drawQuiz()}});
 $('signs').addEventListener('click',e=>{const s=e.target.closest('[data-s]');if(s){const k=s.dataset.s;picked.has(k)?picked.delete(k):picked.add(k);drawQuiz()}});
 
 // library
 const drawLib=()=>{
- $('lcrops').innerHTML=[['','Tất cả'],...Object.entries(CROPS)].map(([k,v])=>`<button class="chip" data-l="${k}" aria-pressed="${k===lcrop}">${v}</button>`).join('');
+ $('lkinds').innerHTML=[['','Tất cả'],...Object.entries(KIND)].map(([k,v])=>`<button class="chip" data-k="${k}" aria-pressed="${k===lkind}">${v}</button>`).join('');
+ $('lcrops').innerHTML=[['','Mọi cây'],...Object.entries(CROPS)].map(([k,v])=>`<button class="chip" data-l="${k}" aria-pressed="${k===lcrop}">${v}</button>`).join('');
  const q=$('q').value.trim().toLowerCase();
- const r=D.filter(d=>!d.healthy&&(!lcrop||d.crop===lcrop)&&(!q||(d.name+' '+d.symptoms+' '+(d.cause||'')).toLowerCase().includes(q)));
- $('libcount').textContent=`${D.filter(d=>!d.healthy).length} bệnh và vấn đề thường gặp trên 5 nhóm cây.`;
- $('lib').innerHTML=r.map(d=>card(d,d.noAI?'':'<span class="pct" style="font-size:13px">AI nhận ảnh</span>')).join('')||'<p class="meta">Không tìm thấy.</p>';
+ const r=D.filter(d=>!d.healthy&&!d.aiOnly&&(!lkind||d.kind===lkind)&&(!lcrop||d.crops.includes(lcrop))&&(!q||(d.name+' '+d.symptoms+' '+(d.cause||'')).toLowerCase().includes(q)));
+ const cnt=k=>D.filter(d=>!d.healthy&&!d.aiOnly&&d.kind===k).length;
+ $('libcount').textContent=`${cnt('benh')} bệnh và ${cnt('sau')} nhóm sâu, dịch hại thường gặp trên 5 nhóm cây.`;
+ $('lib').innerHTML=r.map(d=>card(d,d.noAI?'':`<span class="pct" style="font-size:13px">${d.nhom&&d.id!=='sau_buom_trang'?'AI nhận nhóm sâu':'AI nhận ảnh'}</span>`)).join('')||'<p class="meta">Không tìm thấy.</p>';
 };
 $('lcrops').addEventListener('click',e=>{const c=e.target.closest('[data-l]');if(c){lcrop=c.dataset.l;drawLib()}});
+$('lkinds').addEventListener('click',e=>{const c=e.target.closest('[data-k]');if(c){lkind=c.dataset.k;drawLib()}});
 $('q').addEventListener('input',drawLib);
 
 // AI
 const entryFor=l=>D.find(d=>d.id===l)||D.find(d=>d.ai===l);
+// Hai mô hình: một nhận bệnh trên lá, quả; một nhận sâu, côn trùng (và biết ảnh nào không có sâu)
+const MODELS=[['plant_disease.onnx',16915990],['pest.onnx',8486035]];
 async function loadModel(){
- try{
-  ort.env.wasm.wasmPaths=new URL('lib/',location.href).href;ort.env.wasm.numThreads=1;
-  const r=await fetch('plant_disease.onnx');const total=+r.headers.get('Content-Length')||16915990;
+ ort.env.wasm.wasmPaths=new URL('lib/',location.href).href;ort.env.wasm.numThreads=1;
+ const total=MODELS.reduce((a,m)=>a+m[1],0);let before=0;
+ const one=async([url,size])=>{
+  const r=await fetch(url);if(!r.ok)throw new Error(url+' '+r.status);
   const rd=r.body.getReader();const parts=[];let got=0;
-  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('pb').style.width=Math.min(100,got/total*100)+'%';$('st').textContent=`Đang tải mô hình AI… ${(got/1048576).toFixed(1)} / ${(total/1048576).toFixed(1)} MB`}
-  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
-  sess=await ort.InferenceSession.create(buf,{executionProviders:['wasm']});
-  $('st').textContent='AI đã sẵn sàng. Chụp hoặc chọn một ảnh.';$('pb').parentElement.style.display='none';
- }catch(err){$('st').textContent='Không tải được mô hình AI: '+err.message+'. Bạn vẫn dùng được phần hỏi theo triệu chứng.';}
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('pb').style.width=Math.min(100,(before+got)/total*100)+'%';$('st').textContent=`Đang tải mô hình AI… ${((before+got)/1048576).toFixed(1)} / ${(total/1048576).toFixed(1)} MB`}
+  before+=size;const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  return ort.InferenceSession.create(buf,{executionProviders:['wasm']});
+ };
+ try{sess=await one(MODELS[0])}catch(err){$('st').textContent='Không tải được mô hình AI: '+err.message+'. Bạn vẫn dùng được phần hỏi theo dấu hiệu.';return}
+ try{psess=await one(MODELS[1]);$('st').textContent='AI đã sẵn sàng. Chụp hoặc chọn một ảnh.'}
+ catch(err){$('st').textContent='AI nhận bệnh đã sẵn sàng, nhưng chưa tải được phần nhận sâu ('+err.message+').'}
+ $('pb').parentElement.style.display='none';
 }
 function toTensor(img){
  const c=document.createElement('canvas');c.width=c.height=224;const x=c.getContext('2d');
@@ -178,14 +194,28 @@ async function run(file){
  await img.decode();
  if(!sess){$('res').innerHTML='<p class="note">Mô hình AI chưa tải xong, đợi vài giây rồi thử lại.</p>';return}
  $('res').innerHTML='<p class="meta">Đang phân tích…</p>';
- const out=await sess.run({image:toTensor(img)});const z=[...out.logits.data],mx=Math.max(...z),e=z.map(v=>Math.exp(v-mx)),S=e.reduce((a,b)=>a+b);
- const top=e.map((v,i)=>({l:labels[i],p:v/S})).sort((a,b)=>b.p-a.p).slice(0,3);
- const sure=top[0].p>=.6;last={file,top};showGive(top);
- let h=sure?'':'<p class="note bad"><b>AI chưa chắc chắn.</b> Ảnh có thể chưa rõ, hoặc cây và bệnh này chưa có trong dữ liệu. Hãy chụp gần một lá bệnh, hoặc dùng phần “Hỏi theo triệu chứng”.</p>';
- h+=top.filter((t,i)=>i===0||t.p>=.1).map((t,i)=>{const d=entryFor(t.l);let d2=d;if(t.l==='bau_bi__phan_trang')d2={...d,name:'Phấn trắng (dưa, bí)'};return card(d2,`<span class="pct">${Math.round(t.p*100)}%</span>`,i===0&&sure)}).join('');
- h+='<p class="note">AI hiện nhận ảnh tốt nhất với cà chua, dưa chuột, dưa hấu, đậu và bệnh phấn trắng; chưa nhận ảnh rau cải. Kết quả chỉ để tham khảo.</p>';
+ const x=toTensor(img);
+ const rank=async(se,ls)=>{const z=[...(await se.run({image:x})).logits.data],mx=Math.max(...z),e=z.map(v=>Math.exp(v-mx)),S=e.reduce((a,b)=>a+b);return e.map((v,i)=>({l:ls[i],p:v/S})).sort((a,b)=>b.p-a.p)};
+ const dis=(await rank(sess,labels)).slice(0,3),pall=psess?await rank(psess,plabels):[];
+ const none=pall.find(t=>t.l==='khong_co_sau'),pest=pall.filter(t=>t!==none).slice(0,3);
+ // chỉ coi là sâu khi mô hình sâu đủ chắc, để không lấn át ảnh lá bệnh
+ const isPest=!!none&&pest[0].p>=.5,top=isPest?pest:dis,sure=top[0].p>=.6;
+ last={file,top:[...dis,...pall.slice(0,3)]};showGive(top);
+ const cards=(ts,hi)=>ts.filter((t,i)=>i===0||t.p>=.1).map((t,i)=>{
+  const pc=`<span class="pct">${Math.round(t.p*100)}%</span>`;
+  const d=entryFor(t.l);return card(t.l==='bau_bi__phan_trang'?{...d,crops:['dua_chuot','dua'],name:'Phấn trắng (dưa, bí)'}:d,pc,i===0&&hi)}).join('');
+ let h=sure?'':'<p class="note bad"><b>AI chưa chắc chắn.</b> Ảnh có thể chưa rõ, hoặc bệnh, sâu này chưa có trong dữ liệu. Hãy chụp gần một lá hay một con sâu, hoặc dùng phần “Dấu hiệu”.</p>';
+ h+=cards(top,sure);
+ if(isPest&&top[0].l==='sau_non')h+=`<div class="card"><b>Sâu nằm trên cây nào?</b><div class="chips" id="scrops" style="margin-bottom:0">${Object.entries(CROPS).map(([k,v])=>`<button class="chip" data-sc="${k}" aria-pressed="false">${v}</button>`).join('')}</div></div><div class="res" id="sres" style="margin-top:0"></div>`;
+ if(isPest)h+=`<details><summary>Không phải sâu? Xem AI đoán bệnh gì</summary><div class="res">${cards(dis,false)}</div></details>`;
+ else if(pest.length&&pest[0].p>=.05)h+=`<details${pest[0].p>=.25?' open':''}><summary>Có thấy con sâu, côn trùng? Xem AI đoán con gì</summary><div class="res">${cards(pest,false)}</div></details>`;
+ h+='<p class="note">Với bệnh, AI nhận tốt nhất ở cà chua, dưa chuột, dưa hấu, đậu và bệnh phấn trắng; chưa nhận bệnh trên rau cải. Với sâu, hãy chụp thật gần con vật. Kết quả chỉ để tham khảo.</p>';
  $('res').innerHTML=h;$('res').scrollIntoView({behavior:'smooth',block:'start'});
 }
+// sâu non: AI chỉ nhận ra nhóm, người dùng chọn cây để xem các loài hay gặp
+$('res').addEventListener('click',e=>{const c=e.target.closest('[data-sc]');if(!c)return;
+ for(const b of c.parentElement.children)b.setAttribute('aria-pressed',b===c);
+ $('sres').innerHTML=D.filter(d=>d.nhom==='sau_non'&&d.crops.includes(c.dataset.sc)).map(d=>card(d)).join('')});
 for(const id of['cam','pick'])$(id).addEventListener('change',e=>{run(e.target.files[0]).catch(err=>{$('res').innerHTML='<p class="note bad">Không đọc được ảnh: '+esc(err.message)+'</p>'});e.target.value=''});
 const dr=$('drop');dr.addEventListener('dragover',e=>e.preventDefault());dr.addEventListener('drop',e=>{e.preventDefault();run(e.dataTransfer.files[0])});
 
@@ -195,7 +225,7 @@ function showGive(top){
  if(!CAN)return;
  const f=$('give');f.hidden=false;$('gok').checked=false;$('gbtn').disabled=true;$('gst').textContent='';$('gnote').value='';
  const first=entryFor(top[0].l);
- $('truth').innerHTML='<option value="khong_biet">Tôi không biết</option>'+Object.entries(CROPS).map(([c,n])=>`<optgroup label="${esc(n)}">`+D.filter(d=>d.crop===c).map(d=>`<option value="${esc(d.id)}">${esc(d.name)}</option>`).join('')+'</optgroup>').join('')+'<option value="khac">Bệnh khác hoặc cây khác</option>';
+ $('truth').innerHTML='<option value="khong_biet">Tôi không biết</option>'+Object.entries(CROPS).map(([c,n])=>`<optgroup label="${esc(n)}">`+D.filter(d=>d.kind==='benh'&&d.crops.includes(c)).map(d=>`<option value="${esc(d.id)}">${esc(d.name)}</option>`).join('')+'</optgroup>').join('')+`<optgroup label="Sâu, dịch hại, côn trùng">${D.filter(d=>d.kind!=='benh').map(d=>`<option value="${esc(d.id)}">${esc(d.name)}</option>`).join('')}</optgroup>`+'<option value="khac">Bệnh, sâu hoặc cây khác</option>';
  $('truth').value=first?first.id:'khong_biet';
 }
 $('gok').addEventListener('change',e=>{$('gbtn').disabled=!e.target.checked});
@@ -215,7 +245,7 @@ $('give').addEventListener('submit',async e=>{
   const path=new Date().toISOString().slice(0,10)+'/'+crypto.randomUUID()+'.jpg';
   let r=await fetch(`${CFG.SUPABASE_URL}/storage/v1/object/photos/${path}`,{method:'POST',headers:{...H,'Content-Type':'image/jpeg'},body:blob});
   if(!r.ok)throw new Error('lưu ảnh '+r.status);
-  r=await fetch(`${CFG.SUPABASE_URL}/rest/v1/photos`,{method:'POST',headers:{...H,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({path,truth:$('truth').value,note:$('gnote').value.slice(0,200),ai:last.top.map(t=>({label:t.l,p:Math.round(t.p*1000)/1000})),app_version:'v3'})});
+  r=await fetch(`${CFG.SUPABASE_URL}/rest/v1/photos`,{method:'POST',headers:{...H,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({path,truth:$('truth').value,note:$('gnote').value.slice(0,200),ai:last.top.map(t=>({label:t.l,p:Math.round(t.p*1000)/1000})),app_version:'v4'})});
   if(!r.ok)throw new Error('lưu thông tin '+r.status);
   $('gst').textContent='Đã gửi. Cảm ơn bạn đã giúp AI chính xác hơn!';$('gok').checked=false;
  }catch(err){$('gst').textContent='Không gửi được ('+(err&&err.message||err)+'). Thử lại sau.';$('gbtn').disabled=false}
@@ -225,7 +255,7 @@ if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWor
 let ip=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ip=e;$('inst').hidden=false});
 $('inst').addEventListener('click',async()=>{if(!ip)return;ip.prompt();await ip.userChoice;ip=null;$('inst').hidden=true});
 
-Promise.all([fetch('diseases.json').then(r=>r.json()),fetch('labels.json').then(r=>r.json())]).then(([d,l])=>{D=d;labels=l;drawQuiz();drawLib();loadModel()}).catch(err=>{$('st').textContent='Lỗi tải dữ liệu: '+err.message});
+Promise.all(['diseases.json','pests.json','labels.json','pest_labels.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,l,pl])=>{D=[...d.map(x=>({...x,kind:'benh',crops:[x.crop]})),...p];labels=l;plabels=pl;drawQuiz();drawLib();loadModel()}).catch(err=>{$('st').textContent='Lỗi tải dữ liệu: '+err.message});
 }
 </script>
 </body>

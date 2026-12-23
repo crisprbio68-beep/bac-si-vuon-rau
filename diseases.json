@@ -398,19 +398,6 @@
 "noAI": true
 },
 {
-"id": "cai__sau_to",
-"crop": "cai",
-"name": "Sâu tơ, bọ nhảy",
-"cause": "Côn trùng",
-"symptoms": "Lá thủng lỗ nhỏ hoặc chỉ còn lớp biểu bì mỏng như cửa sổ; sâu nhỏ xanh, động là búng mình nhả tơ.",
-"when": "Mùa khô, trồng cải liên tục.",
-"treat": "Lưới chắn côn trùng, bẫy dính vàng. Phun thuốc sinh học Bt hoặc chế phẩm neem.",
-"signs": [
-"la_thung"
-],
-"noAI": true
-},
-{
 "id": "dau__gi_sat",
 "crop": "dau",
 "name": "Gỉ sắt",

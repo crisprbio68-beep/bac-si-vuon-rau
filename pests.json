@@ -1,0 +1,519 @@
+[
+{
+"id": "sau_to",
+"kind": "sau",
+"crops": [
+"cai"
+],
+"name": "Sâu tơ",
+"cause": "Plutella xylostella",
+"symptoms": "Sâu nhỏ dưới 1 cm, xanh nhạt, thon hai đầu, giãy mạnh và nhả tơ buông mình khi bị chạm. Lá bị ăn lỗ chỗ, có chỗ chỉ còn lớp màng trong như cửa sổ.",
+"when": "Trời mát, khô, trồng cải liên tục nhiều vụ.",
+"treat": "Che lưới chắn côn trùng ngay khi trồng, bắt sâu và ngắt lá có trứng, tưới phun mưa vào chiều tối. Phun chế phẩm Bt khi sâu còn nhỏ, phun kỹ mặt dưới lá. Sâu tơ rất nhanh nhờn thuốc nên đừng dùng mãi một loại.",
+"signs": [
+"la_thung",
+"thay_sau",
+"la_cuon_to"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_buom_trang",
+"kind": "sau",
+"crops": [
+"cai"
+],
+"name": "Sâu xanh bướm trắng",
+"cause": "Pieris rapae, Pieris canidia",
+"symptoms": "Sâu xanh lục mịn như nhung, dài đến 3 cm, nằm dọc gân lá. Lá bị ăn thủng to, chỉ còn gân; có phân xanh đọng ở nõn. Có bướm trắng bay quanh vườn.",
+"when": "Trời mát, nắng ráo, có nhiều bướm trắng.",
+"treat": "Bắt sâu và trứng vàng nhỏ ở mặt dưới lá mỗi ngày, che lưới không cho bướm đẻ. Phun Bt khi sâu còn nhỏ.",
+"signs": [
+"la_thung",
+"thay_sau"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_khoang",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Sâu khoang, sâu xanh da láng",
+"cause": "Spodoptera litura, Spodoptera exigua",
+"symptoms": "Ổ trứng phủ lông vàng nâu. Sâu non sống thành đám, gặm lá chỉ còn màng; sâu lớn tản ra ăn thủng lá, ăn cả quả. Sâu khoang có vệt đen trên lưng gần đầu.",
+"when": "Nóng ẩm, sau mưa; sâu lớn ăn chủ yếu ban đêm.",
+"treat": "Ngắt bỏ lá có ổ trứng hoặc đám sâu mới nở, đây là cách hiệu quả nhất. Bắt sâu lúc chiều tối. Phun Bt hoặc chế phẩm virus NPV khi sâu còn nhỏ.",
+"signs": [
+"la_thung",
+"thay_sau",
+"qua_duc"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_xanh_duc_qua",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dau",
+"dua"
+],
+"name": "Sâu xanh đục quả",
+"cause": "Helicoverpa armigera",
+"symptoms": "Sâu xanh, nâu hoặc hồng, có sọc dọc thân, chui nửa mình vào quả. Quả có lỗ tròn, có phân sâu, dễ thối theo.",
+"when": "Lúc cây ra hoa, đậu quả; trời ấm.",
+"treat": "Hái và tiêu hủy quả bị đục, bắt sâu, tỉa bớt lá cho thoáng. Phun Bt khi trứng mới nở, trước khi sâu chui vào quả. Có thể trồng cúc vạn thọ xung quanh để dẫn dụ.",
+"signs": [
+"qua_duc",
+"thay_sau",
+"la_thung"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_xam",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Sâu xám",
+"cause": "Agrotis ipsilon",
+"symptoms": "Cây con bị cắn đứt ngang gốc vào ban đêm. Bới đất quanh gốc thấy sâu xám đen, trơn bóng, cuộn tròn.",
+"when": "Cây mới trồng, đất ẩm, nhiều cỏ dại.",
+"treat": "Bới đất quanh cây bị đứt để bắt sâu vào sáng sớm. Quấn cổ giấy hoặc cắt cốc nhựa quây gốc cây con, ấn sâu 2–3 cm xuống đất. Làm sạch cỏ, phơi đất trước khi trồng.",
+"signs": [
+"cay_con_dut",
+"thay_sau"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_duc_qua_dau",
+"kind": "sau",
+"crops": [
+"dau"
+],
+"name": "Sâu đục quả đậu",
+"cause": "Maruca vitrata",
+"symptoms": "Hoa và quả non bị tơ kết dính lại. Quả có lỗ, có phân đùn ra; sâu trắng kem, có hai hàng chấm sẫm trên lưng.",
+"when": "Lúc đậu ra hoa, kết quả; nóng ẩm.",
+"treat": "Hái bỏ hoa bị kết tơ và quả bị đục, dọn sạch cây sau thu hoạch. Phun Bt vào chiều mát khi cây ra hoa, trước khi sâu chui vào quả.",
+"signs": [
+"qua_duc",
+"la_cuon_to",
+"thay_sau"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_xanh_dua",
+"kind": "sau",
+"crops": [
+"dua_chuot",
+"dua"
+],
+"name": "Sâu xanh hai sọc trắng",
+"cause": "Diaphania indica",
+"symptoms": "Sâu xanh có hai sọc trắng dọc lưng, nhả tơ cuốn lá non rồi ăn bên trong. Lá còn trơ gân, vỏ quả bị gặm hoặc đục.",
+"when": "Từ lúc cây leo giàn đến khi có quả, trời ấm.",
+"treat": "Gỡ lá bị cuốn để bắt sâu, dọn sạch dây sau thu hoạch. Phun Bt khi sâu còn nhỏ, phun ướt mặt dưới lá.",
+"signs": [
+"la_cuon_to",
+"la_thung",
+"thay_sau",
+"qua_duc"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_do",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Sâu đo xanh",
+"cause": "Chrysodeixis, Trichoplusia",
+"symptoms": "Sâu xanh, khi bò thì cong lưng như đang đo. Lá bị ăn thủng lỗ to không đều.",
+"when": "Quanh năm, nhiều khi trời ấm.",
+"treat": "Bắt bằng tay, che lưới. Phun Bt khi sâu còn nhỏ.",
+"signs": [
+"la_thung",
+"thay_sau"
+],
+"nhom": "sau_non"
+},
+{
+"id": "sau_duc_la_ca_chua",
+"kind": "sau",
+"crops": [
+"ca_chua"
+],
+"name": "Sâu đục lá cà chua Nam Mỹ",
+"cause": "Phthorimaea (Tuta) absoluta",
+"symptoms": "Lá có mảng trong, trắng bạc rồi nâu khô như cháy, bên trong thấy sâu và phân đen. Quả có lỗ nhỏ, thường gần cuống.",
+"when": "Trời nóng, khoảng tháng 3 đến tháng 10. Đã ghi nhận ở Sơn La từ năm 2019.",
+"treat": "Ngắt lá và quả bị hại, cho vào túi kín rồi phơi nắng hoặc tiêu hủy. Che lưới, đặt bẫy dính. Loài này lây nhanh và nhờn nhiều thuốc: hãy báo cán bộ khuyến nông hoặc trạm bảo vệ thực vật.",
+"signs": [
+"duong_ngoan_ngoeo",
+"qua_duc",
+"thay_sau"
+]
+},
+{
+"id": "bo_nhay",
+"kind": "sau",
+"crops": [
+"cai"
+],
+"name": "Bọ nhảy",
+"cause": "Phyllotreta striolata",
+"symptoms": "Lá chi chít lỗ tròn nhỏ như rắc kim. Bọ đen bóng 2–3 mm, có hai sọc vàng cong trên lưng, nhảy tanh tách khi bị động. Con non sống trong đất, ăn rễ.",
+"when": "Nóng, khô; ruộng trồng cải liên tục.",
+"treat": "Luân canh với cây không phải họ cải, phơi đất 1–2 tuần trước khi trồng. Che lưới mắt nhỏ ngay sau khi gieo, chèn kín mép. Đặt bẫy dính vàng sát ngọn cây, dọn cỏ và gốc cải cũ.",
+"signs": [
+"lo_li_ti",
+"la_thung",
+"bo_canh_cung"
+]
+},
+{
+"id": "bo_bau_vang",
+"kind": "sau",
+"crops": [
+"dua_chuot",
+"dua"
+],
+"name": "Bọ bầu vàng (bọ dưa)",
+"cause": "Aulacophora",
+"symptoms": "Bọ cánh cứng màu vàng cam, dài 6–8 mm, ăn lá thành vòng tròn. Con non ăn rễ, làm cây héo vàng.",
+"when": "Cây con mới có vài lá, trời nắng ấm.",
+"treat": "Bắt bọ vào sáng sớm khi chúng còn chậm, che lưới cho cây con đến khi ra hoa. Nhổ và dọn sạch dây dưa cũ.",
+"signs": [
+"la_thung",
+"bo_canh_cung",
+"heo"
+]
+},
+{
+"id": "bo_rua_an_la",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"dau"
+],
+"name": "Bọ rùa ăn lá (28 chấm)",
+"cause": "Henosepilachna vigintioctopunctata",
+"symptoms": "Bọ rùa màu cam đục, phủ lông mịn, nhiều chấm đen. Con non vàng, đầy gai. Lá bị cạo chỉ còn lớp màng và gân như lưới.",
+"when": "Trời ấm, gần cây họ cà, họ bầu bí.",
+"treat": "Bắt bọ, con non và ổ trứng vàng ở mặt dưới lá, thả vào nước xà phòng. Đừng nhầm với bọ rùa có ích: loài có ích lưng bóng và không ăn lá.",
+"signs": [
+"la_thung",
+"bo_canh_cung"
+]
+},
+{
+"id": "rep_muoi",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Rệp muội (rầy mềm)",
+"cause": "Họ Aphididae",
+"symptoms": "Đám rệp nhỏ li ti xanh, vàng hoặc đen bám ngọn và mặt dưới lá. Lá xoăn, dính mật, có muội đen, có kiến. Rệp truyền bệnh khảm virus.",
+"when": "Trời mát, khô; cây được bón nhiều đạm.",
+"treat": "Xịt nước mạnh cho rệp rơi, làm lại sau vài ngày. Phun nước xà phòng loãng hoặc dầu neem lúc chiều mát, thử trước trên một lá. Giữ bọ rùa, bọ cánh gân; bớt phân đạm.",
+"signs": [
+"con_nho_bam",
+"xoan_kham",
+"muoi_den",
+"vang_la"
+]
+},
+{
+"id": "bo_phan_trang",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Bọ phấn trắng",
+"cause": "Bemisia tabaci",
+"symptoms": "Rung cây thấy đám côn trùng trắng nhỏ bay lên. Mặt dưới lá có con non dẹt màu vàng nhạt; lá vàng, dính mật, có muội đen. Truyền bệnh xoăn vàng lá cà chua.",
+"when": "Mùa khô nóng, nhà lưới kín.",
+"treat": "Đặt bẫy dính vàng ngang ngọn cây, che lưới mắt nhỏ. Phun nước xà phòng loãng hoặc dầu neem vào mặt dưới lá lúc chiều mát, lặp lại 5–7 ngày. Nhổ cây bị xoăn vàng.",
+"signs": [
+"bay_trang",
+"con_nho_bam",
+"muoi_den",
+"vang_la"
+]
+},
+{
+"id": "bo_tri",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Bọ trĩ (bù lạch)",
+"cause": "Họ Thripidae",
+"symptoms": "Côn trùng thon nhỏ 1–2 mm, vàng hoặc nâu, chui trong hoa và đọt. Lá có vệt trắng bạc lấm chấm đen; đọt dưa chùn lại, ngóc lên, không vươn được.",
+"when": "Mùa khô, nóng; dưa hấu rất hay bị.",
+"treat": "Tưới đủ nước, phủ bạt hoặc rơm, đặt bẫy dính xanh dương hoặc vàng. Phun nước xà phòng, dầu neem hoặc chế phẩm nấm Beauveria vào đọt lúc chiều mát. Dọn cỏ quanh vườn.",
+"signs": [
+"cham_bac",
+"xoan_kham",
+"con_nho_bam"
+]
+},
+{
+"id": "nhen_do",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"dau"
+],
+"name": "Nhện đỏ",
+"cause": "Tetranychus",
+"symptoms": "Lá lấm tấm chấm vàng trắng rồi vàng khô. Mặt dưới lá có chấm đỏ li ti di chuyển; nặng thì có tơ mỏng giăng kín.",
+"when": "Nóng, khô, nhiều bụi.",
+"treat": "Xịt nước mạnh vào mặt dưới lá vài ngày một lần, tưới đủ nước. Ngắt lá bị nặng. Phun nước xà phòng loãng hoặc dầu neem lúc chiều mát. Tránh thuốc trừ sâu phổ rộng vì diệt luôn nhện có ích.",
+"signs": [
+"cham_bac",
+"to_nhen",
+"vang_la"
+]
+},
+{
+"id": "doi_duc_la",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Dòi đục lá (ruồi vẽ bùa)",
+"cause": "Liriomyza",
+"symptoms": "Đường ngoằn ngoèo màu trắng trên mặt lá, đầu nhỏ rồi to dần. Bên trong có dòi vàng rất nhỏ.",
+"when": "Mùa khô, ấm; thường ở lá già trước.",
+"treat": "Ngắt lá bị nặng đem tiêu hủy, đặt bẫy dính vàng. Cây lớn chịu được vài đường đục, không cần phun. Hạn chế thuốc phổ rộng để giữ ong ký sinh.",
+"signs": [
+"duong_ngoan_ngoeo"
+]
+},
+{
+"id": "ruoi_duc_qua",
+"kind": "sau",
+"crops": [
+"dua_chuot",
+"dua",
+"ca_chua"
+],
+"name": "Ruồi đục quả",
+"cause": "Zeugodacus cucurbitae, Bactrocera",
+"symptoms": "Quả non có vết chích nhỏ, rỉ nhựa, méo rồi vàng, thối, rụng. Bổ ra thấy dòi trắng. Ruồi giống ong nhỏ, vàng nâu.",
+"when": "Lúc có quả non, trời ấm ẩm.",
+"treat": "Bao quả ngay sau khi đậu bằng túi lưới hoặc túi giấy. Nhặt hết quả rụng, cho vào túi kín phơi nắng, không vứt tại vườn. Đặt bẫy dẫn dụ hoặc bả protein.",
+"signs": [
+"qua_doi",
+"qua_thoi"
+]
+},
+{
+"id": "ruoi_duc_than_dau",
+"kind": "sau",
+"crops": [
+"dau"
+],
+"name": "Ruồi đục thân đậu",
+"cause": "Ophiomyia phaseoli",
+"symptoms": "Cây con vàng, héo rồi chết. Gốc thân sưng, nứt; tách ra thấy dòi hoặc nhộng nâu. Lá đôi đầu tiên có chấm vàng nhạt.",
+"when": "Từ khi mọc đến 3–4 tuần tuổi, đất khô.",
+"treat": "Gieo tập trung, phủ rơm. Vun gốc sau mọc 2–3 tuần để cây ra rễ mới. Nhổ và tiêu hủy cây bị nặng, luân canh với cây khác họ đậu.",
+"signs": [
+"heo",
+"vang_la",
+"than_sung"
+],
+"noAI": true
+},
+{
+"id": "bo_xit",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dau",
+"dua_chuot",
+"dua"
+],
+"name": "Bọ xít",
+"cause": "Nezara viridula, Riptortus, Leptoglossus",
+"symptoms": "Bọ dẹt hình khiên màu xanh, hoặc nâu thon dài, có mùi hôi. Chích hút làm quả có đốm, sượng, méo; hạt đậu lép.",
+"when": "Lúc cây có quả, gần bụi rậm và cỏ dại.",
+"treat": "Bắt vào sáng sớm, thả vào nước xà phòng; ngắt ổ trứng xếp hàng dưới lá. Dọn cỏ quanh vườn. Đeo găng vì dịch của bọ xít gây rát.",
+"signs": [
+"bo_canh_cung",
+"qua_dom_meo"
+]
+},
+{
+"id": "rep_sap",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua",
+"dau"
+],
+"name": "Rệp sáp",
+"cause": "Họ Pseudococcidae",
+"symptoms": "Cụm trắng như bông ở nách lá, cuống, gốc. Lá vàng, dính mật, có muội đen, nhiều kiến.",
+"when": "Nóng khô, vườn rậm, có kiến tha đi.",
+"treat": "Dùng bàn chải hoặc bông thấm nước xà phòng lau sạch, tỉa cành bị nặng. Diệt kiến quanh gốc. Phun nước xà phòng hoặc dầu khoáng lúc chiều mát.",
+"signs": [
+"con_nho_bam",
+"muoi_den",
+"bong_trang"
+]
+},
+{
+"id": "oc_sen",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Ốc sên, sên trần",
+"cause": "Lissachatina fulica, họ Veronicellidae, Agriolimacidae",
+"symptoms": "Lá, cây con bị ăn lỗ to, mép nham nhở qua đêm. Có vệt nhớt khô bóng trên lá và đất.",
+"when": "Mưa, ẩm; ăn ban đêm.",
+"treat": "Soi đèn bắt ban đêm, đeo găng tay vì ốc sên mang ký sinh trùng. Đặt ván hoặc bẹ chuối ẩm để ốc chui vào rồi thu gom buổi sáng. Tưới buổi sáng, dọn chỗ rậm. Rửa thật kỹ rau ăn sống.",
+"signs": [
+"vet_nhot",
+"la_thung",
+"cay_con_dut"
+]
+},
+{
+"id": "chau_chau",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Châu chấu, cào cào",
+"cause": "Họ Acrididae",
+"symptoms": "Mép lá bị gặm nham nhở, mất từng mảng lớn. Thấy châu chấu nhảy khi đi qua.",
+"when": "Mùa khô, gần bãi cỏ hoặc ruộng lúa.",
+"treat": "Che lưới cho cây con, bắt lúc sáng sớm khi còn chậm, cắt cỏ quanh vườn. Vài con thì không cần phun.",
+"signs": [
+"la_thung"
+]
+},
+{
+"id": "bo_rua_co_ich",
+"kind": "ich",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Bọ rùa có ích",
+"cause": "Coccinella, Harmonia, Cheilomenes",
+"symptoms": "Bọ rùa lưng bóng, đỏ hoặc cam, có chấm hoặc vệt đen. Cả con lớn lẫn con non dài màu đen cam đều ăn rệp.",
+"when": "Xuất hiện khi vườn có rệp.",
+"treat": "Đừng giết. Đây là bạn của nhà vườn, mỗi con ăn hàng chục con rệp mỗi ngày. Hạn chế phun thuốc để giữ chúng.",
+"signs": []
+},
+{
+"id": "sau_non",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Sâu non (sâu ăn lá, đục quả)",
+"cause": "Ấu trùng của các loài bướm, ngài",
+"symptoms": "Thân mềm, dài, có chân, gặm lá, hoa hoặc đục quả. Ảnh cho biết đây là sâu nhưng chưa đủ để nói chắc loài nào.",
+"when": "Quanh năm, nhiều khi trời ấm ẩm.",
+"treat": "Bắt bằng tay lúc sáng sớm hoặc chiều tối, ngắt lá có ổ trứng, che lưới. Phun chế phẩm Bt khi sâu còn nhỏ, phun ướt mặt dưới lá vào chiều mát.",
+"signs": [],
+"aiOnly": true
+},
+{
+"id": "buom_ngai",
+"kind": "sau",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Bướm đêm (ngài)",
+"cause": "Con trưởng thành của sâu",
+"symptoms": "Ngài đậu yên, cánh nâu hoặc xám. Ngài không ăn lá, nhưng một số loài đẻ trứng nở thành sâu.",
+"when": "Bay nhiều vào ban đêm, hay tới chỗ có đèn.",
+"treat": "Xem mặt dưới lá để tìm ổ trứng và sâu nhỏ, ngắt bỏ nếu thấy. Che lưới chắn côn trùng. Nhiều loài ngài vô hại, không cần phun thuốc.",
+"signs": [],
+"aiOnly": true
+},
+{
+"id": "con_vat_khac",
+"kind": "khac",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Con vật khác",
+"cause": "",
+"symptoms": "Có thể là ong, nhện vườn, kiến, dế, bướm hoặc loài khác, không giống các loài sâu hại trong thư viện.",
+"when": "",
+"treat": "Nhiều loài trong số này có ích. Đừng vội phun thuốc; hãy xem cây có bị ăn hay bị chích hút không.",
+"signs": [],
+"aiOnly": true
+}
+]

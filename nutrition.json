@@ -1,0 +1,438 @@
+[
+{
+"id": "thieu_dam",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu đạm (N)",
+"cause": "Thiếu nitơ",
+"symptoms": "Lá già phía dưới vàng đều cả lá, vàng cả gân, rồi rụng. Cây còi, lá nhỏ, xanh nhạt.",
+"when": "Đất cát, đất nghèo mùn, mưa nhiều rửa trôi, bón phân chuồng chưa hoai.",
+"treat": "Bón thúc phân hữu cơ hoai, phân trùn quế hoặc một lượng nhỏ phân đạm, NPK theo nhãn, cách gốc 10–15 cm rồi tưới nước. Lá mới xanh lại sau khoảng 1–2 tuần, lá đã vàng không xanh lại. Cây đậu tự lấy được một phần đạm nên bón ít.",
+"signs": [
+"la_gia_vang",
+"coi_coc",
+"vang_la"
+]
+},
+{
+"id": "thieu_lan",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu lân (P)",
+"cause": "Thiếu phốt pho",
+"symptoms": "Lá già xanh sẫm rồi tím đỏ, rõ ở mặt dưới và gân lá. Cây lùn, rễ yếu, ra hoa muộn.",
+"when": "Trời lạnh, đất chua hoặc quá ướt, cây con mới trồng.",
+"treat": "Bón lót phân lân hoặc phân hữu cơ hoai trộn vào đất gần rễ. Nếu do trời lạnh thì che ấm, cây thường tự hồi khi ấm lên. Đất chua thì bón vôi trước khi trồng vụ sau.",
+"signs": [
+"la_tim",
+"coi_coc"
+]
+},
+{
+"id": "thieu_kali",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu kali (K)",
+"cause": "Thiếu kali",
+"symptoms": "Mép và chóp lá già vàng rồi cháy nâu, giữa lá còn xanh. Quả nhỏ, chín không đều, kém ngọt.",
+"when": "Lúc cây nuôi quả, đất cát, mưa nhiều.",
+"treat": "Bón phân có kali cao khi cây ra hoa, đậu quả, chia nhiều lần, tưới đều. Có thể dùng một ít tro bếp, nhưng không dùng khi đất đã kiềm.",
+"signs": [
+"chay_mep",
+"la_gia_vang"
+]
+},
+{
+"id": "thieu_magie",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu magiê (Mg)",
+"cause": "Thiếu magiê",
+"symptoms": "Lá già vàng ở phần giữa các gân, gân vẫn xanh như xương cá. Nặng thì có đốm nâu khô.",
+"when": "Đất cát, đất chua, bón quá nhiều kali.",
+"treat": "Phun hoặc tưới magie sunfat (muối Epsom) pha theo nhãn, bớt phân kali. Đất chua thì bón vôi dolomit trước vụ sau.",
+"signs": [
+"vang_gan_xanh",
+"la_gia_vang"
+]
+},
+{
+"id": "thieu_canxi",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu canxi (Ca)",
+"cause": "Thiếu canxi, thường do tưới không đều",
+"symptoms": "Lá non quăn, mép lá non cháy, ngọn có thể chết. Cải bắp, cải thảo cháy mép lá bên trong; cà chua thối đít quả.",
+"when": "Đất lúc khô lúc ướt, bón nhiều đạm, đất chua.",
+"treat": "Việc quan trọng nhất là tưới đều và phủ gốc giữ ẩm. Bớt phân đạm. Đất chua thì bón vôi trước khi trồng 2–3 tuần. Phun canxi qua lá chỉ giúp một phần.",
+"signs": [
+"ngon_chet",
+"chay_mep"
+]
+},
+{
+"id": "thieu_sat",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu sắt (Fe)",
+"cause": "Thiếu sắt, thường do đất kiềm",
+"symptoms": "Lá non trên ngọn vàng nhạt đến trắng, chỉ gân lá còn xanh. Lá già vẫn xanh.",
+"when": "Đất kiềm (pH trên 7), bón quá nhiều vôi, đất úng nước.",
+"treat": "Phun sắt chelate qua lá theo nhãn. Ngừng bón vôi và tro, bón thêm phân hữu cơ, thoát nước tốt.",
+"signs": [
+"vang_gan_xanh",
+"la_non_vang"
+]
+},
+{
+"id": "thieu_bo",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu bo (B)",
+"cause": "Thiếu bo",
+"symptoms": "Ngọn chùn, lá non dày, giòn, biến dạng, đỉnh ngọn chết. Hoa rụng nhiều. Súp lơ, củ cải bị rỗng, nâu ruột.",
+"when": "Đất cát, đất quá khô, đất bón nhiều vôi. Các loại cải cần nhiều bo.",
+"treat": "Phun phân bón lá có bo đúng liều trên nhãn, tưới đều. Không tự tăng liều vì thừa bo rất dễ gây ngộ độc cho cây.",
+"signs": [
+"ngon_chet",
+"rung_hoa"
+]
+},
+{
+"id": "thieu_luu_huynh",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu lưu huỳnh (S)",
+"cause": "Thiếu lưu huỳnh",
+"symptoms": "Cả lá non vàng nhạt đều, thân mảnh. Giống thiếu đạm nhưng bắt đầu từ lá non. Lá cải cong lòng máng, mặt dưới hơi đỏ.",
+"when": "Đất cát, ít mùn.",
+"treat": "Bón phân có lưu huỳnh như super lân, đạm SA hoặc kali sunfat theo nhãn. Bổ sung phân hữu cơ.",
+"signs": [
+"la_non_vang",
+"coi_coc"
+]
+},
+{
+"id": "thieu_kem_mangan",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu kẽm, mangan (Zn, Mn)",
+"cause": "Thiếu vi lượng, thường do đất kiềm",
+"symptoms": "Lá non vàng lốm đốm giữa các gân, gân xanh. Thiếu kẽm còn làm lá nhỏ, đốt thân ngắn lại.",
+"when": "Đất kiềm, bón nhiều vôi hoặc nhiều lân.",
+"treat": "Phun phân bón lá vi lượng tổng hợp theo nhãn. Ngừng bón vôi, thêm phân hữu cơ.",
+"signs": [
+"vang_gan_xanh",
+"la_non_vang",
+"coi_coc"
+]
+},
+{
+"id": "thua_dam",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thừa đạm",
+"cause": "Bón quá nhiều đạm",
+"symptoms": "Lá xanh đậm, to, mềm, cây um tùm nhưng ít hoa, ít quả. Dễ bị rệp và bệnh.",
+"when": "Bón nhiều phân đạm, phân gà, nước tiểu, bánh dầu.",
+"treat": "Ngừng bón đạm 2–3 tuần, tưới đủ nước, tỉa bớt lá. Khi cây sắp ra hoa thì chuyển sang phân có kali cao hơn. Rau ăn lá ngừng bón đạm trước khi thu hoạch theo hướng dẫn trên nhãn.",
+"signs": [
+"um_tum",
+"rung_hoa"
+]
+},
+{
+"id": "chay_phan",
+"kind": "dinhduong",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Cháy phân, đất mặn",
+"cause": "Phân quá đậm hoặc bón sát gốc",
+"symptoms": "Mép và chóp lá cháy nâu nhanh sau khi bón phân, cây héo dù đất ẩm. Mặt đất có lớp muối trắng.",
+"when": "Bón nhiều một lần, phân chuồng tươi, trồng chậu lâu ngày.",
+"treat": "Gạt bỏ phân thừa. Tưới đẫm nước sạch cho thoát hết xuống đáy, lặp lại vài lần. Ngừng bón đến khi cây ra lá mới. Sau này bón ít một, xa gốc, tưới sau khi bón.",
+"signs": [
+"chay_mep",
+"heo"
+]
+},
+{
+"id": "cay_con_vong",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Cây con vống, thân yếu",
+"cause": "Thiếu ánh sáng",
+"symptoms": "Thân cao, mảnh, nhợt màu, ngả về phía sáng, dễ đổ.",
+"when": "Gieo trong nhà, gieo quá dày, tưới nhiều.",
+"treat": "Đưa ra chỗ sáng hơn, tập nắng dần trong 5–7 ngày. Tỉa thưa, bớt tưới. Khi trồng cà chua có thể vùi thân sâu đến gần lá đầu tiên.",
+"signs": [
+"than_vong"
+]
+},
+{
+"id": "ung_re",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Úng nước, thối rễ",
+"cause": "Tưới quá nhiều, đất không thoát nước",
+"symptoms": "Lá vàng, cây héo dù đất còn ướt. Rễ nâu, mềm, có mùi.",
+"when": "Mưa dài, đất sét, chậu không có lỗ thoát.",
+"treat": "Ngừng tưới, khơi rãnh hoặc đục lỗ thoát nước, xới nhẹ mặt đất. Chỉ tưới khi lớp đất sâu 2–3 cm đã khô. Vụ sau lên luống cao, trộn thêm phân hữu cơ hoai, trấu.",
+"signs": [
+"heo",
+"vang_la",
+"dat_uot"
+]
+},
+{
+"id": "thieu_nuoc",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Thiếu nước",
+"cause": "Đất khô",
+"symptoms": "Lá rũ giữa trưa, sáng sớm tươi lại. Lâu ngày thì lá dưới khô, hoa rụng, quả nhỏ.",
+"when": "Nắng nóng, gió, đất cát, trồng chậu nhỏ.",
+"treat": "Tưới đẫm vào gốc lúc sáng sớm, phủ rơm hoặc lá khô. Tưới sâu và đều tốt hơn tưới lắt nhắt. Nếu sáng sớm cây vẫn héo thì kiểm tra bệnh héo hoặc thối rễ.",
+"signs": [
+"heo",
+"rung_hoa"
+]
+},
+{
+"id": "rung_hoa",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"dau"
+],
+"name": "Rụng hoa, không đậu quả",
+"cause": "Nóng quá, lạnh quá hoặc thiếu thụ phấn",
+"symptoms": "Hoa vàng cuống rồi rụng, hoặc quả non teo đi. Dưa ra nhiều hoa đực lúc đầu là bình thường.",
+"when": "Cà chua hay rụng hoa khi đêm trên 24°C hoặc dưới 13°C; cũng gặp khi khô hạn, thừa đạm, ít ong.",
+"treat": "Tưới đều, che bớt nắng gắt, bớt đạm. Rung nhẹ chùm hoa cà chua vào buổi sáng. Với dưa, lấy hoa đực chấm vào nhụy hoa cái lúc sáng sớm. Tránh phun thuốc khi hoa nở.",
+"signs": [
+"rung_hoa"
+]
+},
+{
+"id": "nut_qua",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua"
+],
+"name": "Nứt quả",
+"cause": "Lượng nước thay đổi đột ngột",
+"symptoms": "Quả nứt vòng quanh cuống hoặc nứt dọc, thường khi gần chín.",
+"when": "Mưa lớn hoặc tưới đẫm sau thời gian khô.",
+"treat": "Tưới đều, phủ gốc giữ ẩm. Hái quả chín sớm trước đợt mưa lớn. Quả vừa nứt nên ăn ngay.",
+"signs": [
+"nut_qua"
+]
+},
+{
+"id": "ca_chua__thoi_dit_qua",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua"
+],
+"name": "Thối đít quả",
+"cause": "Quả thiếu canxi, do tưới không đều",
+"symptoms": "Đáy quả thâm đen, lõm, khô như da.",
+"when": "Đất lúc khô lúc ướt, bón nhiều đạm.",
+"treat": "Tưới đều, phủ gốc giữ ẩm, bớt đạm, ngắt bỏ quả hỏng. Đất chua thì bón vôi trước vụ sau. Đây không phải bệnh lây, quả sau có thể vẫn tốt.",
+"signs": [
+"qua_thoi"
+]
+},
+{
+"id": "ram_nang",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua",
+"dua_chuot"
+],
+"name": "Rám nắng quả",
+"cause": "Nắng gắt chiếu thẳng vào quả",
+"symptoms": "Phía quả hướng ra nắng có mảng trắng hoặc vàng nhạt, sau khô, lõm.",
+"when": "Nắng nóng, sau khi tỉa quá nhiều lá.",
+"treat": "Giữ lại lá che quả, che lưới đen hoặc rơm cho quả lúc nắng gắt. Hái bỏ quả đã thối.",
+"signs": [
+"ram_nang"
+]
+},
+{
+"id": "qua_meo",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua"
+],
+"name": "Quả méo, dị dạng",
+"cause": "Thụ phấn kém, nhiệt độ bất thường",
+"symptoms": "Dưa cong, thắt eo, to một đầu. Cà chua nhăn, có sẹo ở đáy quả (mặt mèo).",
+"when": "Lạnh hoặc nóng quá lúc ra hoa, mưa nhiều, ít ong, thiếu nước.",
+"treat": "Hái bỏ quả méo để cây nuôi quả khác. Thụ phấn bằng tay buổi sáng, tưới đều, bón cân đối. Nếu quả có vết chích thì xem mục Bọ xít và Ruồi đục quả.",
+"signs": [
+"qua_meo"
+]
+},
+{
+"id": "dua_dang",
+"kind": "phattrien",
+"crops": [
+"dua_chuot"
+],
+"name": "Dưa chuột bị đắng",
+"cause": "Cây bị nóng, khô hạn",
+"symptoms": "Quả đắng, nhất là phần gần cuống và vỏ.",
+"when": "Nắng nóng, thiếu nước.",
+"treat": "Tưới đều, phủ gốc, che bớt nắng. Hái quả đúng lứa. Cắt bỏ phần cuống và gọt vỏ; nếu vẫn đắng nhiều thì không nên ăn. Vụ sau chọn giống ít đắng.",
+"signs": [
+"qua_dang"
+]
+},
+{
+"id": "cai_ra_ngong",
+"kind": "phattrien",
+"crops": [
+"cai"
+],
+"name": "Cải ra ngồng sớm",
+"cause": "Nhiệt độ bất thường, cây bị sốc",
+"symptoms": "Cải vươn thân, ra hoa khi lá còn nhỏ, lá đắng và dai.",
+"when": "Gặp rét rồi ấm lên, nắng dài, thiếu nước, cây giống quá già.",
+"treat": "Thu hoạch ngay, ngồng non vẫn ăn được. Vụ sau trồng đúng thời vụ, dùng cây giống non, tưới đều.",
+"signs": [
+"ra_ngong"
+]
+},
+{
+"id": "ngo_doc_thuoc_co",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Ngộ độc thuốc cỏ, thuốc trừ sâu",
+"cause": "Thuốc bay vào hoặc pha quá liều",
+"symptoms": "Lá non quăn xoắn, dài hẹp như lá dương xỉ, hoặc cháy đốm đều nhiều cây cùng lúc sau khi phun.",
+"when": "Vài ngày sau khi phun thuốc trong vườn hoặc ruộng bên cạnh.",
+"treat": "Xả nước rửa lá ngay nếu mới dính thuốc. Tưới đủ nước, chờ cây ra lá mới. Không ăn rau vừa dính thuốc. Dùng bình phun riêng cho thuốc cỏ.",
+"signs": [
+"xoan_kham",
+"chay_mep",
+"ngon_chet"
+]
+},
+{
+"id": "cham_lon",
+"kind": "phattrien",
+"crops": [
+"ca_chua",
+"dua_chuot",
+"dua",
+"cai",
+"dau"
+],
+"name": "Cây chậm lớn, còi cọc",
+"cause": "Đất chai cứng, đất chua, chậu nhỏ hoặc trời lạnh",
+"symptoms": "Cây đứng yên nhiều tuần, lá nhỏ, không có dấu hiệu sâu bệnh rõ. Nhổ lên thấy rễ ngắn hoặc cuộn tròn.",
+"when": "Đất nén, ít mùn, trồng quá dày, thiếu nắng.",
+"treat": "Kiểm tra lần lượt: đủ 6 giờ nắng, đất tơi, thoát nước, chậu đủ rộng, khoảng cách trồng. Đo độ chua đất bằng giấy thử, đa số rau hợp pH 6–6,8. Trộn phân hữu cơ hoai. Nếu rễ có nốt sưng thì có thể bị tuyến trùng.",
+"signs": [
+"coi_coc"
+]
+}
+]

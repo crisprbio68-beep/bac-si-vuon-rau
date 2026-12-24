@@ -1,0 +1,31 @@
+NGUỒN ẢNH DẠY AI
+Mỗi dòng: tên bộ ảnh | nhãn dùng | giấy phép | địa chỉ. Ảnh đã được thu nhỏ, chọn lọc và gán lại nhãn tiếng Việt.
+
+BỆNH, DINH DƯỠNG, QUẢ (plant_disease.onnx)
+PlantVillage | bệnh cà chua, phấn trắng bí | theo kho gốc | github.com/spMohanty/PlantVillage-Dataset
+PlantDoc | bệnh cà chua, phấn trắng bí ngoài đồng | CC BY 4.0 | github.com/pratikkayal/PlantDoc-Dataset
+iBean (Makerere AI Lab) | đốm góc, gỉ sắt đậu | MIT | github.com/AI-Lab-Makerere/ibean
+Tomato-Village | thiếu đạm, kali, magie, héo đốm, sâu vẽ bùa cà chua | CC BY 4.0 | doi.org/10.1007/s00530-023-01158-y
+TOM2024 | quả cà chua thối đít, nứt, rám nắng, héo xanh, sâu đục quả, sâu non | CC BY 4.0 | doi.org/10.17632/3d4yg89rtr.1
+Tomatica, lá và quả cà chua Tây Java | bệnh lá, thối đít quả, quả méo, quả bị sâu đục | CC BY 4.0 | huggingface.co/tomatica
+AD Greenhouse Tomato | khảm, đốm vi khuẩn cà chua | CC BY 4.0 | doi.org/10.6084/m9.figshare.31145998.v2
+Kurdistan Watermelon Disease | thiếu sắt, thán thư, sương mai, nhện đỏ dưa hấu | CC BY 4.0 | doi.org/10.17632/4dyy62bvfp.1
+Watermelon Disease Recognition | bệnh dưa hấu | CC BY 4.0 | doi.org/10.17632/ntzym554jp.1
+Cucumber Disease Recognition | bệnh dưa chuột | CC BY 4.0 | doi.org/10.17632/y6d3z6f8z9.1
+CAIR Bottle Gourd | thiếu đạm, thán thư, sương mai bầu | CC BY 4.0 | doi.org/10.17632/x6rpc5nzzm.1
+Sweet Pumpkin Disease Recognition | sương mai, khảm bí | CC BY 4.0 | doi.org/10.17632/7397w9h5tb.1
+Luffa Disease | khảm mướp | CC BY 4.0 | huggingface.co/datasets/Project-AgML/Luffa_disease_classification
+Ash Gourd Disease | sương mai bí đao | CC BY 4.0 | doi.org/10.17632/zj4th6xvdp.2
+Plant Leaf Disease | cà chua, bầu, mướp đắng, cải | CC BY 4.0 | doi.org/10.17632/n67gctmjyj.3
+Radish Leaf Disease | đốm đen, sương mai, khảm, bọ nhảy trên họ cải | CC BY 4.0 | doi.org/10.17632/s973cz2jcd.1
+VegNet Cauliflower | bệnh súp lơ | CC BY 4.0 | doi.org/10.17632/t5sssfgn2v.3
+Comprehensive Vegetable Leaf Disease | bệnh bắp cải, súp lơ, củ cải | CC BY 4.0 | doi.org/10.17632/rh8c5tgg5k.1
+Bean and Cowpea Leaf Disease | khảm, gỉ sắt đậu | CC BY 4.0 | doi.org/10.17632/ykvcrjffzd.1
+Bean Disease Tanzania | thán thư, gỉ sắt đậu | CC BY 4.0 | doi.org/10.5281/zenodo.8286126
+Cauliflower Leaf Disease | chỉ dùng để kiểm tra | CC BY 4.0 | doi.org/10.17632/x995snz7p3.1
+
+SÂU, CÔN TRÙNG (pest.onnx)
+iNaturalist Open Data | 20 nhóm sâu, côn trùng | từng ảnh, xem anh-inaturalist.txt
+TomatoEbola | sâu đục lá cà chua | MIT
+Tuta absoluta Leafminer | sâu đục lá cà chua | CC BY 4.0 | doi.org/10.5281/zenodo.4305416
+Các bộ TOM2024, Tomatica, Tomato-Village, Kurdistan Watermelon, Radish Leaf Disease ở trên cũng được dùng cho sâu đục quả, sâu non, ruồi đục lá, nhện đỏ, bọ nhảy.

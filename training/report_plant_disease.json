@@ -1,0 +1,813 @@
+{
+ "labels": [
+  "bau_bi__kham",
+  "bau_bi__phan_trang",
+  "ca_chua__dom_la_septoria",
+  "ca_chua__dom_vi_khuan",
+  "ca_chua__dom_vong",
+  "ca_chua__heo_dom",
+  "ca_chua__heo_xanh",
+  "ca_chua__kham",
+  "ca_chua__khoe",
+  "ca_chua__moc_la",
+  "ca_chua__qua_khoe",
+  "ca_chua__suong_mai",
+  "ca_chua__thoi_dit_qua",
+  "ca_chua__xoan_vang_la",
+  "cai__dom_den",
+  "cai__kham",
+  "cai__khoe",
+  "cai__suong_mai",
+  "cai__thoi_den",
+  "cai__thoi_nhun",
+  "dau__dom_la_goc",
+  "dau__gi_sat",
+  "dau__kham",
+  "dau__khoe",
+  "dau__than_thu",
+  "dua_chuot__heo_vi_khuan",
+  "dua_chuot__la_khoe",
+  "dua_chuot__nut_than_chay_nhua",
+  "dua_chuot__qua_khoe",
+  "dua_chuot__suong_mai",
+  "dua_chuot__than_thu",
+  "dua_chuot__thoi_bung_qua",
+  "dua_chuot__thoi_qua_pythium",
+  "dua_hau__kham_virus",
+  "dua_hau__khoe",
+  "dua_hau__suong_mai",
+  "dua_hau__than_thu",
+  "nut_qua",
+  "qua_meo",
+  "ram_nang",
+  "thieu_dam",
+  "thieu_kali",
+  "thieu_magie",
+  "thieu_sat"
+ ],
+ "n_train": 25493,
+ "test": {
+  "n": 2897,
+  "top1": 0.9551,
+  "top3": 0.9948,
+  "per_class": {
+   "bau_bi__kham": {
+    "n": 65,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "bau_bi__phan_trang": {
+    "n": 50,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__dom_la_septoria": {
+    "n": 80,
+    "recall": 0.887,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__dom_vong",
+      5
+     ],
+     [
+      "ca_chua__dom_vi_khuan",
+      3
+     ]
+    ]
+   },
+   "ca_chua__dom_vi_khuan": {
+    "n": 113,
+    "recall": 0.912,
+    "top3": 0.982,
+    "nham": [
+     [
+      "ca_chua__dom_vong",
+      5
+     ],
+     [
+      "ca_chua__dom_la_septoria",
+      4
+     ]
+    ]
+   },
+   "ca_chua__dom_vong": {
+    "n": 153,
+    "recall": 0.771,
+    "top3": 0.987,
+    "nham": [
+     [
+      "ca_chua__dom_la_septoria",
+      10
+     ],
+     [
+      "ca_chua__heo_dom",
+      10
+     ]
+    ]
+   },
+   "ca_chua__heo_dom": {
+    "n": 83,
+    "recall": 0.964,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__dom_vong",
+      2
+     ],
+     [
+      "ca_chua__khoe",
+      1
+     ]
+    ]
+   },
+   "ca_chua__heo_xanh": {
+    "n": 26,
+    "recall": 0.885,
+    "top3": 0.962,
+    "nham": [
+     [
+      "ca_chua__khoe",
+      2
+     ],
+     [
+      "ca_chua__xoan_vang_la",
+      1
+     ]
+    ]
+   },
+   "ca_chua__kham": {
+    "n": 69,
+    "recall": 0.942,
+    "top3": 0.986,
+    "nham": [
+     [
+      "ca_chua__dom_vi_khuan",
+      3
+     ],
+     [
+      "ca_chua__khoe",
+      1
+     ]
+    ]
+   },
+   "ca_chua__khoe": {
+    "n": 167,
+    "recall": 0.97,
+    "top3": 0.994,
+    "nham": [
+     [
+      "ca_chua__kham",
+      2
+     ],
+     [
+      "ca_chua__xoan_vang_la",
+      2
+     ]
+    ]
+   },
+   "ca_chua__moc_la": {
+    "n": 60,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__qua_khoe": {
+    "n": 41,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__suong_mai": {
+    "n": 107,
+    "recall": 0.869,
+    "top3": 0.972,
+    "nham": [
+     [
+      "ca_chua__dom_vong",
+      4
+     ],
+     [
+      "ca_chua__heo_dom",
+      4
+     ]
+    ]
+   },
+   "ca_chua__thoi_dit_qua": {
+    "n": 21,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__xoan_vang_la": {
+    "n": 120,
+    "recall": 0.975,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__khoe",
+      2
+     ],
+     [
+      "dua_hau__khoe",
+      1
+     ]
+    ]
+   },
+   "cai__dom_den": {
+    "n": 95,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "cai__kham": {
+    "n": 34,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "cai__khoe": {
+    "n": 103,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "cai__suong_mai": {
+    "n": 61,
+    "recall": 0.984,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__moc_la",
+      1
+     ]
+    ]
+   },
+   "cai__thoi_den": {
+    "n": 96,
+    "recall": 0.979,
+    "top3": 1.0,
+    "nham": [
+     [
+      "bau_bi__phan_trang",
+      1
+     ],
+     [
+      "dua_hau__khoe",
+      1
+     ]
+    ]
+   },
+   "cai__thoi_nhun": {
+    "n": 25,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dau__dom_la_goc": {
+    "n": 35,
+    "recall": 0.971,
+    "top3": 0.971,
+    "nham": [
+     [
+      "dua_chuot__suong_mai",
+      1
+     ]
+    ]
+   },
+   "dau__gi_sat": {
+    "n": 106,
+    "recall": 0.953,
+    "top3": 0.991,
+    "nham": [
+     [
+      "dau__dom_la_goc",
+      5
+     ]
+    ]
+   },
+   "dau__kham": {
+    "n": 85,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dau__khoe": {
+    "n": 116,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dau__than_thu": {
+    "n": 40,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__heo_vi_khuan": {
+    "n": 40,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__la_khoe": {
+    "n": 129,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__nut_than_chay_nhua": {
+    "n": 20,
+    "recall": 0.95,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_chuot__suong_mai",
+      1
+     ]
+    ]
+   },
+   "dua_chuot__qua_khoe": {
+    "n": 40,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__suong_mai": {
+    "n": 127,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__than_thu": {
+    "n": 72,
+    "recall": 0.986,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_chuot__nut_than_chay_nhua",
+      1
+     ]
+    ]
+   },
+   "dua_chuot__thoi_bung_qua": {
+    "n": 40,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_chuot__thoi_qua_pythium": {
+    "n": 21,
+    "recall": 0.952,
+    "top3": 1.0,
+    "nham": [
+     [
+      "thieu_sat",
+      1
+     ]
+    ]
+   },
+   "dua_hau__kham_virus": {
+    "n": 50,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "dua_hau__khoe": {
+    "n": 76,
+    "recall": 0.934,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_hau__than_thu",
+      3
+     ],
+     [
+      "thieu_sat",
+      2
+     ]
+    ]
+   },
+   "dua_hau__suong_mai": {
+    "n": 62,
+    "recall": 0.952,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_hau__than_thu",
+      3
+     ]
+    ]
+   },
+   "dua_hau__than_thu": {
+    "n": 81,
+    "recall": 0.951,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_hau__khoe",
+      2
+     ],
+     [
+      "thieu_sat",
+      2
+     ]
+    ]
+   },
+   "nut_qua": {
+    "n": 5,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "qua_meo": {
+    "n": 17,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ram_nang": {
+    "n": 6,
+    "recall": 0.833,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__thoi_dit_qua",
+      1
+     ]
+    ]
+   },
+   "thieu_dam": {
+    "n": 48,
+    "recall": 0.854,
+    "top3": 0.938,
+    "nham": [
+     [
+      "dua_chuot__la_khoe",
+      7
+     ]
+    ]
+   },
+   "thieu_kali": {
+    "n": 8,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "thieu_magie": {
+    "n": 60,
+    "recall": 0.867,
+    "top3": 1.0,
+    "nham": [
+     [
+      "thieu_dam",
+      7
+     ],
+     [
+      "ca_chua__heo_dom",
+      1
+     ]
+    ]
+   },
+   "thieu_sat": {
+    "n": 44,
+    "recall": 0.909,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dua_hau__than_thu",
+      4
+     ]
+    ]
+   }
+  },
+  "ti_le_chac_chan": 0.949,
+  "dung_khi_chac_chan": 0.9767
+ },
+ "plantdoc_test": {
+  "n": 75,
+  "top1": 0.6533,
+  "top3": 0.9467,
+  "per_class": {
+   "bau_bi__phan_trang": {
+    "n": 6,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__dom_la_septoria": {
+    "n": 11,
+    "recall": 1.0,
+    "top3": 1.0,
+    "nham": []
+   },
+   "ca_chua__dom_vi_khuan": {
+    "n": 9,
+    "recall": 0.333,
+    "top3": 0.889,
+    "nham": [
+     [
+      "ca_chua__dom_la_septoria",
+      5
+     ],
+     [
+      "cai__suong_mai",
+      1
+     ]
+    ]
+   },
+   "ca_chua__dom_vong": {
+    "n": 9,
+    "recall": 0.889,
+    "top3": 0.889,
+    "nham": [
+     [
+      "ca_chua__xoan_vang_la",
+      1
+     ]
+    ]
+   },
+   "ca_chua__kham": {
+    "n": 10,
+    "recall": 0.2,
+    "top3": 0.9,
+    "nham": [
+     [
+      "ca_chua__moc_la",
+      3
+     ],
+     [
+      "ca_chua__xoan_vang_la",
+      2
+     ]
+    ]
+   },
+   "ca_chua__khoe": {
+    "n": 8,
+    "recall": 0.625,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__moc_la",
+      2
+     ],
+     [
+      "ca_chua__kham",
+      1
+     ]
+    ]
+   },
+   "ca_chua__moc_la": {
+    "n": 6,
+    "recall": 0.5,
+    "top3": 0.833,
+    "nham": [
+     [
+      "ca_chua__dom_vong",
+      2
+     ],
+     [
+      "ca_chua__xoan_vang_la",
+      1
+     ]
+    ]
+   },
+   "ca_chua__suong_mai": {
+    "n": 10,
+    "recall": 0.7,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__moc_la",
+      1
+     ],
+     [
+      "ca_chua__dom_vong",
+      1
+     ]
+    ]
+   },
+   "ca_chua__xoan_vang_la": {
+    "n": 6,
+    "recall": 0.667,
+    "top3": 1.0,
+    "nham": [
+     [
+      "ca_chua__kham",
+      1
+     ],
+     [
+      "ca_chua__khoe",
+      1
+     ]
+    ]
+   }
+  },
+  "ti_le_chac_chan": 0.653,
+  "dung_khi_chac_chan": 0.7755
+ },
+ "ibean_test": {
+  "n": 128,
+  "top1": 0.9531,
+  "top3": 1.0,
+  "per_class": {
+   "dau__dom_la_goc": {
+    "n": 43,
+    "recall": 0.953,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dau__gi_sat",
+      2
+     ]
+    ]
+   },
+   "dau__gi_sat": {
+    "n": 43,
+    "recall": 0.93,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dau__dom_la_goc",
+      2
+     ],
+     [
+      "dua_chuot__suong_mai",
+      1
+     ]
+    ]
+   },
+   "dau__khoe": {
+    "n": 42,
+    "recall": 0.976,
+    "top3": 1.0,
+    "nham": [
+     [
+      "dau__gi_sat",
+      1
+     ]
+    ]
+   }
+  },
+  "ti_le_chac_chan": 0.984,
+  "dung_khi_chac_chan": 0.9683
+ },
+ "nguon_chua_gap_truoc_khi_gop": {
+  "ghi_chu": "Đo trước khi gộp hai bộ này vào ảnh học ở bước cuối: vùng Tây Java mới và ảnh súp lơ từ nguồn khác",
+  "vung_moi_tay_java": {
+   "n": 736,
+   "top1": 0.5,
+   "top3": 0.8356,
+   "per_class": {
+    "ca_chua__dom_la_septoria": {
+     "n": 68,
+     "recall": 0.338,
+     "top3": 0.912,
+     "nham": [
+      [
+       "ca_chua__dom_vi_khuan",
+       29
+      ],
+      [
+       "ca_chua__dom_vong",
+       16
+      ]
+     ]
+    },
+    "ca_chua__dom_vi_khuan": {
+     "n": 225,
+     "recall": 0.102,
+     "top3": 0.596,
+     "nham": [
+      [
+       "qua_meo",
+       92
+      ],
+      [
+       "ca_chua__dom_vong",
+       79
+      ]
+     ]
+    },
+    "ca_chua__dom_vong": {
+     "n": 90,
+     "recall": 0.356,
+     "top3": 0.922,
+     "nham": [
+      [
+       "ca_chua__dom_vi_khuan",
+       25
+      ],
+      [
+       "ca_chua__suong_mai",
+       18
+      ]
+     ]
+    },
+    "ca_chua__kham": {
+     "n": 16,
+     "recall": 0.75,
+     "top3": 0.938,
+     "nham": [
+      [
+       "ca_chua__dom_vong",
+       3
+      ],
+      [
+       "ca_chua__dom_vi_khuan",
+       1
+      ]
+     ]
+    },
+    "ca_chua__qua_khoe": {
+     "n": 158,
+     "recall": 0.886,
+     "top3": 0.962,
+     "nham": [
+      [
+       "qua_meo",
+       8
+      ],
+      [
+       "ca_chua__thoi_dit_qua",
+       8
+      ]
+     ]
+    },
+    "ca_chua__suong_mai": {
+     "n": 42,
+     "recall": 0.524,
+     "top3": 0.786,
+     "nham": [
+      [
+       "ca_chua__dom_la_septoria",
+       8
+      ],
+      [
+       "ca_chua__dom_vong",
+       6
+      ]
+     ]
+    },
+    "ca_chua__thoi_dit_qua": {
+     "n": 137,
+     "recall": 0.847,
+     "top3": 0.993,
+     "nham": [
+      [
+       "qua_meo",
+       20
+      ],
+      [
+       "ca_chua__suong_mai",
+       1
+      ]
+     ]
+    }
+   },
+   "ti_le_chac_chan": 0.51,
+   "dung_khi_chac_chan": 0.664
+  },
+  "sup_lo_nguon_moi": {
+   "n": 400,
+   "top1": 0.5525,
+   "top3": 0.8025,
+   "per_class": {
+    "cai__khoe": {
+     "n": 200,
+     "recall": 0.745,
+     "top3": 0.93,
+     "nham": [
+      [
+       "ca_chua__khoe",
+       31
+      ],
+      [
+       "ca_chua__dom_la_septoria",
+       11
+      ]
+     ]
+    },
+    "cai__thoi_den": {
+     "n": 200,
+     "recall": 0.36,
+     "top3": 0.675,
+     "nham": [
+      [
+       "cai__khoe",
+       45
+      ],
+      [
+       "cai__dom_den",
+       40
+      ]
+     ]
+    }
+   },
+   "ti_le_chac_chan": 0.327,
+   "dung_khi_chac_chan": 0.8168
+  }
+ }
+}

@@ -89,21 +89,7 @@
 "treat": "Không có thuốc chữa: nhổ bỏ, rắc vôi chỗ trồng. Luân canh với lúa hoặc ngô, ghép gốc cà tím.",
 "signs": [
 "heo"
-],
-"noAI": true
-},
-{
-"id": "ca_chua__thoi_dit_qua",
-"crop": "ca_chua",
-"name": "Thối đít quả (không phải bệnh)",
-"cause": "Thiếu canxi, tưới không đều",
-"symptoms": "Đáy quả thâm đen, lõm, khô như da.",
-"when": "Đất lúc khô lúc ướt, bón nhiều đạm.",
-"treat": "Tưới đều, phủ gốc giữ ẩm, bổ sung canxi (vôi, vỏ trứng nghiền, canxi nitrat).",
-"signs": [
-"qua_thoi"
-],
-"noAI": true
+]
 },
 {
 "id": "ca_chua__khoe",
@@ -112,6 +98,41 @@
 "healthy": true,
 "symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
 "treat": "Tiếp tục chăm sóc. Nếu cây vẫn có vấn đề, thử hỏi theo triệu chứng hoặc chụp lại gần chỗ bị bệnh.",
+"signs": []
+},
+{
+"id": "ca_chua__kham",
+"crop": "ca_chua",
+"name": "Khảm lá virus",
+"cause": "Virus khảm ToMV, TMV hoặc CMV",
+"symptoms": "Lá loang lổ xanh đậm xanh nhạt, nhăn, có khi hẹp như lá dương xỉ; cây chậm lớn, quả ít và loang màu.",
+"when": "Lây qua tay, dụng cụ, hạt giống; CMV do rệp truyền.",
+"treat": "Không có thuốc chữa: nhổ bỏ cây bệnh. Rửa tay bằng xà phòng, lau dụng cụ trước khi tỉa cây khác, trừ rệp và dùng hạt sạch.",
+"signs": [
+"xoan_kham"
+]
+},
+{
+"id": "ca_chua__heo_dom",
+"crop": "ca_chua",
+"name": "Héo đốm (virus)",
+"cause": "Virus TSWV, do bọ trĩ truyền",
+"symptoms": "Lá non ngả màu đồng, có nhiều đốm nâu nhỏ, ngọn chùn và chết dần; quả có vòng tròn đồng tâm.",
+"when": "Trời ấm khô, nhiều bọ trĩ.",
+"treat": "Không có thuốc chữa: nhổ bỏ cây bệnh sớm. Trừ bọ trĩ bằng bẫy dính xanh, làm sạch cỏ dại, chọn giống kháng.",
+"signs": [
+"dom_nho",
+"ngon_chet",
+"heo"
+]
+},
+{
+"id": "ca_chua__qua_khoe",
+"crop": "ca_chua",
+"name": "Quả cà chua khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc, tưới đều để tránh nứt quả.",
 "signs": []
 },
 {
@@ -217,7 +238,7 @@
 "signs": [
 "xoan_kham"
 ],
-"noAI": true
+"ai": "bau_bi__kham"
 },
 {
 "id": "dua_chuot__fusarium",
@@ -230,8 +251,7 @@
 "signs": [
 "heo",
 "vang_la"
-],
-"noAI": true
+]
 },
 {
 "id": "dua_chuot__la_khoe",
@@ -289,8 +309,7 @@
 "treat": "Ghép gốc bầu hoặc bí, luân canh dài, bón Trichoderma.",
 "signs": [
 "heo"
-],
-"noAI": true
+]
 },
 {
 "id": "dua__suong_mai",
@@ -354,8 +373,7 @@
 "signs": [
 "vang_la",
 "dom_goc_canh"
-],
-"noAI": true
+]
 },
 {
 "id": "cai__thoi_nhun",
@@ -367,8 +385,7 @@
 "treat": "Lên luống cao thoát nước, hạn chế vết thương. Nhổ bỏ cây thối.",
 "signs": [
 "thoi_nhun"
-],
-"noAI": true
+]
 },
 {
 "id": "cai__dom_den",
@@ -380,8 +397,7 @@
 "treat": "Tỉa lá già, dọn tàn dư. Phun thuốc gốc đồng.",
 "signs": [
 "dom_tron_vong"
-],
-"noAI": true
+]
 },
 {
 "id": "cai__suong_mai",
@@ -394,8 +410,29 @@
 "signs": [
 "moc_mat_duoi",
 "vang_la"
-],
-"noAI": true
+]
+},
+{
+"id": "cai__kham",
+"crop": "cai",
+"name": "Khảm lá virus",
+"cause": "Virus TuMV, do rệp truyền",
+"symptoms": "Lá loang lổ xanh vàng, nhăn, méo; cây lùn, khó cuốn bắp.",
+"when": "Trời ấm, nhiều rệp.",
+"treat": "Không có thuốc chữa: nhổ bỏ cây bệnh. Trừ rệp, che lưới, làm sạch cỏ họ cải quanh vườn.",
+"signs": [
+"xoan_kham",
+"coi_coc"
+]
+},
+{
+"id": "cai__khoe",
+"crop": "cai",
+"name": "Lá cải khỏe",
+"healthy": true,
+"symptoms": "Không thấy dấu hiệu bệnh rõ ràng.",
+"treat": "Tiếp tục chăm sóc. Nếu cây vẫn có vấn đề, thử hỏi theo dấu hiệu hoặc chụp lại gần chỗ bị bệnh.",
+"signs": []
 },
 {
 "id": "dau__gi_sat",
@@ -433,8 +470,7 @@
 "signs": [
 "qua_thoi",
 "dom_tron_vong"
-],
-"noAI": true
+]
 },
 {
 "id": "dau__kham",
@@ -446,8 +482,7 @@
 "treat": "Không có thuốc chữa: nhổ cây bệnh, trừ rệp, dùng giống kháng.",
 "signs": [
 "xoan_kham"
-],
-"noAI": true
+]
 },
 {
 "id": "dau__khoe",
